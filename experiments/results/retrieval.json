@@ -1,0 +1,5363 @@
+{
+  "top_k": 5,
+  "profiles": 397,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dataset_sha256": "5e87c13566f88f74f01483f129c88678162eb776264061046eeb1794d79096c0",
+  "case_file_sha256": "6274206bd74e4cb2f325703a69f7ac76c35d78ad7c0446d757a5b83e16d04a08",
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "bm25_build_seconds": 0.03322130000015022,
+  "dense_setup_seconds": 37.154148599998734,
+  "paid_api_cost": 0,
+  "summary": {
+    "bm25": {
+      "overall": {
+        "queries": 100,
+        "p50_ms": 0.4885499984084163,
+        "p95_ms": 0.8222599975852063,
+        "recall": 0.9944444444444445,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 0.9888888888888889,
+        "unsupported_candidate_rate": 1
+      },
+      "alias": {
+        "queries": 20,
+        "p50_ms": 0.34294999932171777,
+        "p95_ms": 0.7482649976736866,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "comparison": {
+        "queries": 10,
+        "p50_ms": 0.5391499980760273,
+        "p95_ms": 0.7775500002026092,
+        "recall": 0.95,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 0.9
+      },
+      "exact": {
+        "queries": 60,
+        "p50_ms": 0.4936500008625444,
+        "p95_ms": 0.9822449981584214,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "unsupported": {
+        "queries": 10,
+        "p50_ms": 0.10105000183102675,
+        "p95_ms": 0.49536500264366623,
+        "unsupported_candidate_rate": 1
+      }
+    },
+    "minilm_faiss": {
+      "overall": {
+        "queries": 100,
+        "p50_ms": 23.436200001015095,
+        "p95_ms": 33.54736500150466,
+        "recall": 0.9944444444444445,
+        "reciprocal_rank": 0.9944444444444445,
+        "all_evidence": 0.9888888888888889,
+        "unsupported_candidate_rate": 1
+      },
+      "alias": {
+        "queries": 20,
+        "p50_ms": 24.57710000089719,
+        "p95_ms": 33.54736500150466,
+        "recall": 1.0,
+        "reciprocal_rank": 0.975,
+        "all_evidence": 1
+      },
+      "comparison": {
+        "queries": 10,
+        "p50_ms": 23.47370000279625,
+        "p95_ms": 27.91878999887558,
+        "recall": 0.95,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 0.9
+      },
+      "exact": {
+        "queries": 60,
+        "p50_ms": 22.234399999433663,
+        "p95_ms": 34.58757000444166,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "unsupported": {
+        "queries": 10,
+        "p50_ms": 23.768950002704514,
+        "p95_ms": 29.594915004418,
+        "unsupported_candidate_rate": 1
+      }
+    },
+    "hybrid_rrf": {
+      "overall": {
+        "queries": 100,
+        "p50_ms": 23.143700000218814,
+        "p95_ms": 31.799230003525736,
+        "recall": 0.9944444444444445,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 0.9888888888888889,
+        "unsupported_candidate_rate": 1
+      },
+      "alias": {
+        "queries": 20,
+        "p50_ms": 24.444500002573477,
+        "p95_ms": 29.353359998276574,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "comparison": {
+        "queries": 10,
+        "p50_ms": 24.023750000196742,
+        "p95_ms": 28.36254999965604,
+        "recall": 0.95,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 0.9
+      },
+      "exact": {
+        "queries": 60,
+        "p50_ms": 22.288749998551793,
+        "p95_ms": 32.28441499704786,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "unsupported": {
+        "queries": 10,
+        "p50_ms": 24.941400002717273,
+        "p95_ms": 30.986749998191954,
+        "unsupported_candidate_rate": 1
+      }
+    }
+  },
+  "per_query": {
+    "bm25": [
+      {
+        "case": 1,
+        "slice": "exact",
+        "expected": [
+          "Bukayo Saka"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.9762999980011955,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 2,
+        "slice": "exact",
+        "expected": [
+          "David Raya"
+        ],
+        "retrieved": [
+          "David Raya",
+          "David Brooks",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.7321000011870638,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 3,
+        "slice": "exact",
+        "expected": [
+          "Declan Rice"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Dean Huijsen",
+          "Jesper Lindstrøm",
+          "Lesley Ugochukwu",
+          "Mohamed Salah"
+        ],
+        "latency_ms": 0.7320000004256144,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 4,
+        "slice": "exact",
+        "expected": [
+          "William Saliba"
+        ],
+        "retrieved": [
+          "William Saliba",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.7400999966193922,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 5,
+        "slice": "exact",
+        "expected": [
+          "Ben White"
+        ],
+        "retrieved": [
+          "Ben White",
+          "Morgan Gibbs-White",
+          "Ben Davies",
+          "Ben Johnson",
+          "Dean Huijsen"
+        ],
+        "latency_ms": 1.095200001145713,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 6,
+        "slice": "exact",
+        "expected": [
+          "Kai Havertz"
+        ],
+        "retrieved": [
+          "Kai Havertz"
+        ],
+        "latency_ms": 0.15490000077988952,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 7,
+        "slice": "exact",
+        "expected": [
+          "Leandro Trossard"
+        ],
+        "retrieved": [
+          "Leandro Trossard",
+          "Dean Huijsen",
+          "Jesper Lindstrøm",
+          "Lesley Ugochukwu",
+          "Mohamed Salah"
+        ],
+        "latency_ms": 0.7151999961934052,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 8,
+        "slice": "exact",
+        "expected": [
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Ollie Watkins",
+          "Ollie Scarles",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.6450000000768341,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 9,
+        "slice": "exact",
+        "expected": [
+          "Morgan Rogers"
+        ],
+        "retrieved": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White"
+        ],
+        "latency_ms": 0.05059999966761097,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 10,
+        "slice": "exact",
+        "expected": [
+          "Youri Tielemans"
+        ],
+        "retrieved": [
+          "Youri Tielemans"
+        ],
+        "latency_ms": 0.048499998229090124,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 11,
+        "slice": "exact",
+        "expected": [
+          "Pau Torres"
+        ],
+        "retrieved": [
+          "Pau Torres",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5116999964229763,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 12,
+        "slice": "exact",
+        "expected": [
+          "Antoine Semenyo"
+        ],
+        "retrieved": [
+          "Antoine Semenyo"
+        ],
+        "latency_ms": 0.045900000259280205,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 13,
+        "slice": "exact",
+        "expected": [
+          "Justin Kluivert"
+        ],
+        "retrieved": [
+          "Justin Kluivert",
+          "James Justin",
+          "Justin Devenny"
+        ],
+        "latency_ms": 0.12430000060703605,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 14,
+        "slice": "exact",
+        "expected": [
+          "Dean Huijsen"
+        ],
+        "retrieved": [
+          "Dean Huijsen",
+          "Dean Henderson",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.4775000052177347,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 15,
+        "slice": "exact",
+        "expected": [
+          "Bryan Mbeumo"
+        ],
+        "retrieved": [
+          "Bryan Mbeumo",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.7507999980589375,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 16,
+        "slice": "exact",
+        "expected": [
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Yoane Wissa"
+        ],
+        "latency_ms": 0.05970000347588211,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 17,
+        "slice": "exact",
+        "expected": [
+          "Mikkel Damsgaard"
+        ],
+        "retrieved": [
+          "Mikkel Damsgaard",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5340999996406026,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 18,
+        "slice": "exact",
+        "expected": [
+          "Nathan Collins"
+        ],
+        "retrieved": [
+          "Nathan Collins",
+          "Nathan Aké",
+          "Nathan Broadhead",
+          "Nathan Wood"
+        ],
+        "latency_ms": 0.0501000031363219,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 19,
+        "slice": "exact",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.6108999950811267,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 20,
+        "slice": "exact",
+        "expected": [
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Lewis Dunk",
+          "Lewis Cook",
+          "Keane Lewis-Potter",
+          "Lewis Hall",
+          "Myles Lewis-Skelly"
+        ],
+        "latency_ms": 0.5329999985406175,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 21,
+        "slice": "exact",
+        "expected": [
+          "Danny Welbeck"
+        ],
+        "retrieved": [
+          "Danny Welbeck",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.45790000149281695,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 22,
+        "slice": "exact",
+        "expected": [
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 1.1073999994550832,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 23,
+        "slice": "exact",
+        "expected": [
+          "Marc Cucurella"
+        ],
+        "retrieved": [
+          "Marc Cucurella",
+          "Marc Guéhi"
+        ],
+        "latency_ms": 0.04839999746764079,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 24,
+        "slice": "exact",
+        "expected": [
+          "Nicolas Jackson"
+        ],
+        "retrieved": [
+          "Nicolas Jackson",
+          "Nicolás Domínguez",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.9108000012929551,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 25,
+        "slice": "exact",
+        "expected": [
+          "Eberechi Eze"
+        ],
+        "retrieved": [
+          "Eberechi Eze",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.6199000054039061,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 26,
+        "slice": "exact",
+        "expected": [
+          "Adam Wharton"
+        ],
+        "retrieved": [
+          "Adam Wharton",
+          "Adam Armstrong",
+          "Adam Smith",
+          "Adam Webster"
+        ],
+        "latency_ms": 0.056400000175926834,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 27,
+        "slice": "exact",
+        "expected": [
+          "Jordan Ayew"
+        ],
+        "retrieved": [
+          "Jordan Ayew",
+          "Jordan Pickford",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.48180000158026814,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 28,
+        "slice": "exact",
+        "expected": [
+          "Jordan Pickford"
+        ],
+        "retrieved": [
+          "Jordan Pickford",
+          "Jordan Ayew",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.5332000000635162,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 29,
+        "slice": "exact",
+        "expected": [
+          "James Tarkowski"
+        ],
+        "retrieved": [
+          "James Tarkowski",
+          "James Bree",
+          "James Garner",
+          "Reece James",
+          "James Justin"
+        ],
+        "latency_ms": 1.200599996082019,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 30,
+        "slice": "exact",
+        "expected": [
+          "Dwight McNeil"
+        ],
+        "retrieved": [
+          "Dwight McNeil"
+        ],
+        "latency_ms": 0.07369999366346747,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 31,
+        "slice": "exact",
+        "expected": [
+          "Antonee Robinson"
+        ],
+        "retrieved": [
+          "Antonee Robinson",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5481999978655949,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 32,
+        "slice": "exact",
+        "expected": [
+          "Emile Smith Rowe"
+        ],
+        "retrieved": [
+          "Emile Smith Rowe",
+          "Adam Smith"
+        ],
+        "latency_ms": 0.05329999839887023,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 33,
+        "slice": "exact",
+        "expected": [
+          "Liam Delap"
+        ],
+        "retrieved": [
+          "Liam Delap"
+        ],
+        "latency_ms": 0.07829999958630651,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 34,
+        "slice": "exact",
+        "expected": [
+          "Leif Davis"
+        ],
+        "retrieved": [
+          "Leif Davis"
+        ],
+        "latency_ms": 0.09190000128000975,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 35,
+        "slice": "exact",
+        "expected": [
+          "Jamie Vardy"
+        ],
+        "retrieved": [
+          "Jamie Vardy",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5907000013394281,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 36,
+        "slice": "exact",
+        "expected": [
+          "Harry Winks"
+        ],
+        "retrieved": [
+          "Harry Winks",
+          "Harry Wilson",
+          "Harry Maguire",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.6748999949195422,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 37,
+        "slice": "exact",
+        "expected": [
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Mohamed Salah"
+        ],
+        "latency_ms": 0.05370000144466758,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 38,
+        "slice": "exact",
+        "expected": [
+          "Virgil van Dijk"
+        ],
+        "retrieved": [
+          "Virgil van Dijk",
+          "Sepp van den Berg",
+          "Micky van de Ven",
+          "Jan Paul van Hecke",
+          "Beto"
+        ],
+        "latency_ms": 0.5903999990550801,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 39,
+        "slice": "exact",
+        "expected": [
+          "Alexis Mac Allister"
+        ],
+        "retrieved": [
+          "Alexis Mac Allister",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5442999972729012,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 40,
+        "slice": "exact",
+        "expected": [
+          "Trent Alexander-Arnold"
+        ],
+        "retrieved": [
+          "Trent Alexander-Arnold",
+          "Alexander Isak",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.4999000011594035,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 41,
+        "slice": "exact",
+        "expected": [
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland"
+        ],
+        "latency_ms": 0.047100002120714635,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 42,
+        "slice": "exact",
+        "expected": [
+          "Kevin De Bruyne"
+        ],
+        "retrieved": [
+          "Kevin De Bruyne",
+          "Kevin Schade",
+          "Kevin Danso",
+          "Matthijs de Ligt",
+          "Bobby De Cordova-Reid"
+        ],
+        "latency_ms": 0.4481000069063157,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 43,
+        "slice": "exact",
+        "expected": [
+          "Phil Foden"
+        ],
+        "retrieved": [
+          "Phil Foden",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5623000033665448,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 44,
+        "slice": "exact",
+        "expected": [
+          "Bruno Fernandes"
+        ],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Mateus Fernandes",
+          "Bruno Guimarães",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.5340999996406026,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 45,
+        "slice": "exact",
+        "expected": [
+          "Harry Maguire"
+        ],
+        "retrieved": [
+          "Harry Maguire",
+          "Harry Wilson",
+          "Harry Winks",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.49470000521978363,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 46,
+        "slice": "exact",
+        "expected": [
+          "Kobbie Mainoo"
+        ],
+        "retrieved": [
+          "Kobbie Mainoo"
+        ],
+        "latency_ms": 0.05419999797595665,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 47,
+        "slice": "exact",
+        "expected": [
+          "Alexander Isak"
+        ],
+        "retrieved": [
+          "Alexander Isak",
+          "Trent Alexander-Arnold"
+        ],
+        "latency_ms": 0.04999999509891495,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 48,
+        "slice": "exact",
+        "expected": [
+          "Anthony Gordon"
+        ],
+        "retrieved": [
+          "Anthony Gordon",
+          "Anthony Elanga"
+        ],
+        "latency_ms": 0.04949999856762588,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 49,
+        "slice": "exact",
+        "expected": [
+          "Nick Pope"
+        ],
+        "retrieved": [
+          "Nick Pope",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.48889999743551016,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 50,
+        "slice": "exact",
+        "expected": [
+          "Chris Wood"
+        ],
+        "retrieved": [
+          "Chris Wood",
+          "Chris Richards",
+          "Nathan Wood",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.5123000009916723,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 51,
+        "slice": "exact",
+        "expected": [
+          "Morgan Gibbs-White"
+        ],
+        "retrieved": [
+          "Morgan Gibbs-White",
+          "Ben White",
+          "Morgan Rogers"
+        ],
+        "latency_ms": 0.047599998652003706,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 52,
+        "slice": "exact",
+        "expected": [
+          "Matz Sels"
+        ],
+        "retrieved": [
+          "Matz Sels",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5126000032760203,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 53,
+        "slice": "exact",
+        "expected": [
+          "Tyler Dibling"
+        ],
+        "retrieved": [
+          "Tyler Dibling",
+          "Tyler Adams"
+        ],
+        "latency_ms": 0.06330000178422779,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 54,
+        "slice": "exact",
+        "expected": [
+          "Aaron Ramsdale"
+        ],
+        "retrieved": [
+          "Aaron Ramsdale",
+          "Aaron Cresswell",
+          "Aaron Wan-Bissaka",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.4456999959074892,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 55,
+        "slice": "exact",
+        "expected": [
+          "James Maddison"
+        ],
+        "retrieved": [
+          "James Maddison",
+          "James Bree",
+          "James Garner",
+          "James Tarkowski",
+          "Reece James"
+        ],
+        "latency_ms": 0.531300000147894,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 56,
+        "slice": "exact",
+        "expected": [
+          "Dominic Solanke"
+        ],
+        "retrieved": [
+          "Dominic Solanke",
+          "Dominic Calvert-Lewin",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.7486999966204166,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 57,
+        "slice": "exact",
+        "expected": [
+          "Jarrod Bowen"
+        ],
+        "retrieved": [
+          "Jarrod Bowen"
+        ],
+        "latency_ms": 0.07760000153211877,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 58,
+        "slice": "exact",
+        "expected": [
+          "Mohammed Kudus"
+        ],
+        "retrieved": [
+          "Mohammed Kudus"
+        ],
+        "latency_ms": 0.048000001697801054,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 59,
+        "slice": "exact",
+        "expected": [
+          "Matheus Cunha"
+        ],
+        "retrieved": [
+          "Matheus Cunha",
+          "Matheus Nunes",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.49259999650530517,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 60,
+        "slice": "exact",
+        "expected": [
+          "Rayan Aït-Nouri"
+        ],
+        "retrieved": [
+          "Rayan Aït-Nouri"
+        ],
+        "latency_ms": 0.055000004067551345,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 61,
+        "slice": "alias",
+        "expected": [
+          "Martin Ødegaard"
+        ],
+        "retrieved": [
+          "Martin Ødegaard",
+          "Jorginho",
+          "Ben White",
+          "Bukayo Saka",
+          "David Raya"
+        ],
+        "latency_ms": 0.5586999977822416,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 62,
+        "slice": "alias",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Adam Webster",
+          "Bart Verbruggen",
+          "Brajan Gruda",
+          "Carlos Baleba"
+        ],
+        "latency_ms": 0.5134999955771491,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 63,
+        "slice": "alias",
+        "expected": [
+          "André Onana"
+        ],
+        "retrieved": [
+          "André Onana",
+          "André",
+          "Amadou Onana",
+          "Casemiro",
+          "Joelinton"
+        ],
+        "latency_ms": 0.2027000009547919,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 64,
+        "slice": "alias",
+        "expected": [
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "André Onana",
+          "Axel Disasi",
+          "Boubacar Kamara",
+          "Diego Carlos"
+        ],
+        "latency_ms": 0.5950999984634109,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 65,
+        "slice": "alias",
+        "expected": [
+          "Darwin Núñez"
+        ],
+        "retrieved": [
+          "Darwin Núñez",
+          "Alisson Becker",
+          "Andy Robertson",
+          "Caoimhín Kelleher",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 0.07299999560927972,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 66,
+        "slice": "alias",
+        "expected": [
+          "Bruno Guimarães"
+        ],
+        "retrieved": [
+          "Bruno Guimarães",
+          "Bruno Fernandes",
+          "Joelinton",
+          "Alexander Isak",
+          "Anthony Gordon"
+        ],
+        "latency_ms": 0.48319999768864363,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 67,
+        "slice": "alias",
+        "expected": [
+          "Luis Díaz"
+        ],
+        "retrieved": [
+          "Luis Díaz",
+          "Alisson Becker",
+          "Andy Robertson",
+          "Caoimhín Kelleher",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 0.7742000016150996,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 68,
+        "slice": "alias",
+        "expected": [
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Enzo Fernández",
+          "Christopher Nkunku",
+          "Cole Palmer",
+          "Filip Jørgensen",
+          "Jadon Sancho"
+        ],
+        "latency_ms": 0.10369999654358253,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 69,
+        "slice": "alias",
+        "expected": [
+          "Moisés Caicedo"
+        ],
+        "retrieved": [
+          "Moisés Caicedo"
+        ],
+        "latency_ms": 0.05660000169882551,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 70,
+        "slice": "alias",
+        "expected": [
+          "Raúl Jiménez"
+        ],
+        "retrieved": [
+          "Raúl Jiménez"
+        ],
+        "latency_ms": 0.06059999577701092,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 71,
+        "slice": "alias",
+        "expected": [
+          "Pervis Estupiñán"
+        ],
+        "retrieved": [
+          "Pervis Estupiñán",
+          "Adam Webster",
+          "Bart Verbruggen",
+          "Brajan Gruda",
+          "Carlos Baleba"
+        ],
+        "latency_ms": 0.07890000415500253,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 72,
+        "slice": "alias",
+        "expected": [
+          "Rúben Dias"
+        ],
+        "retrieved": [
+          "Rúben Dias",
+          "Ederson",
+          "Savinho",
+          "Abdukodir Khusanov",
+          "Abdul Fatawu"
+        ],
+        "latency_ms": 0.6068000002414919,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 73,
+        "slice": "alias",
+        "expected": [
+          "Ilkay Gündogan"
+        ],
+        "retrieved": [
+          "Ilkay Gündogan",
+          "Ederson",
+          "Savinho",
+          "Abdukodir Khusanov",
+          "Abdul Fatawu"
+        ],
+        "latency_ms": 0.5698000022675842,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 74,
+        "slice": "alias",
+        "expected": [
+          "Emiliano Martínez"
+        ],
+        "retrieved": [
+          "Emiliano Martínez",
+          "Lisandro Martínez",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.5700999972759746,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 75,
+        "slice": "alias",
+        "expected": [
+          "Lisandro Martínez"
+        ],
+        "retrieved": [
+          "Lisandro Martínez",
+          "Emiliano Martínez",
+          "Casemiro",
+          "Joelinton",
+          "Alejandro Garnacho"
+        ],
+        "latency_ms": 0.1379000023007393,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 76,
+        "slice": "alias",
+        "expected": [
+          "Marc Guéhi"
+        ],
+        "retrieved": [
+          "Marc Guéhi",
+          "Adam Wharton",
+          "Chris Richards",
+          "Daichi Kamada",
+          "Daniel Muñoz"
+        ],
+        "latency_ms": 0.09370000043418258,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 77,
+        "slice": "alias",
+        "expected": [
+          "Fabian Schär"
+        ],
+        "retrieved": [
+          "Fabian Schär",
+          "Joelinton",
+          "Alexander Isak",
+          "Anthony Gordon",
+          "Bruno Guimarães"
+        ],
+        "latency_ms": 0.059300000430084765,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 78,
+        "slice": "alias",
+        "expected": [
+          "Jørgen Strand Larsen"
+        ],
+        "retrieved": [
+          "Jørgen Strand Larsen"
+        ],
+        "latency_ms": 0.056599994422867894,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 79,
+        "slice": "alias",
+        "expected": [
+          "Son Heung-Min"
+        ],
+        "retrieved": [
+          "Son Heung-Min",
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa"
+        ],
+        "latency_ms": 0.5710999976145104,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 80,
+        "slice": "alias",
+        "expected": [
+          "Lucas Paquetá"
+        ],
+        "retrieved": [
+          "Lucas Paquetá",
+          "Emerson",
+          "Aaron Cresswell",
+          "Alphonse Areola",
+          "Carlos Soler"
+        ],
+        "latency_ms": 0.7468999974662438,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 81,
+        "slice": "comparison",
+        "expected": [
+          "Bukayo Saka",
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Mohamed Salah",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.5036000002291985,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 82,
+        "slice": "comparison",
+        "expected": [
+          "Alexander Isak",
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland",
+          "Alexander Isak",
+          "Trent Alexander-Arnold",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.5810000002384186,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 83,
+        "slice": "comparison",
+        "expected": [
+          "Kai Havertz",
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Kai Havertz",
+          "Ollie Watkins",
+          "Ollie Scarles",
+          "Beto",
+          "Evanilson"
+        ],
+        "latency_ms": 0.574699995922856,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 84,
+        "slice": "comparison",
+        "expected": [
+          "Andy Robertson",
+          "Kostas Tsimikas"
+        ],
+        "retrieved": [
+          "Andy Robertson",
+          "Kostas Tsimikas",
+          "Alisson Becker",
+          "Caoimhín Kelleher",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 0.4881999993813224,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 85,
+        "slice": "comparison",
+        "expected": [
+          "Amadou Onana",
+          "André Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Axel Disasi",
+          "Boubacar Kamara",
+          "Diego Carlos",
+          "Emiliano Martínez"
+        ],
+        "latency_ms": 0.14709999959450215,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "all_evidence": false
+      },
+      {
+        "case": 86,
+        "slice": "comparison",
+        "expected": [
+          "Declan Rice",
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Enzo Fernández",
+          "Dean Huijsen",
+          "Jesper Lindstrøm",
+          "Lesley Ugochukwu"
+        ],
+        "latency_ms": 0.8175999973900616,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 87,
+        "slice": "comparison",
+        "expected": [
+          "Gabriel Magalhães",
+          "William Saliba"
+        ],
+        "retrieved": [
+          "Gabriel Magalhães",
+          "William Saliba",
+          "Gabriel Jesus",
+          "Gabriel Martinelli",
+          "Beto"
+        ],
+        "latency_ms": 0.7104999967850745,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 88,
+        "slice": "comparison",
+        "expected": [
+          "Jan Paul van Hecke",
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Jan Paul van Hecke",
+          "Lewis Dunk",
+          "Virgil van Dijk",
+          "Sepp van den Berg",
+          "Micky van de Ven"
+        ],
+        "latency_ms": 0.7286000036401674,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 89,
+        "slice": "comparison",
+        "expected": [
+          "Chris Wood",
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Yoane Wissa",
+          "Chris Wood",
+          "Chris Richards",
+          "Nathan Wood"
+        ],
+        "latency_ms": 0.0698000003467314,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 90,
+        "slice": "comparison",
+        "expected": [
+          "Bruno Fernandes",
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Cole Palmer",
+          "Bruno Fernandes",
+          "Mateus Fernandes",
+          "Alex Palmer",
+          "Bruno Guimarães"
+        ],
+        "latency_ms": 0.49199999921256676,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 91,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks",
+          "Declan Rice"
+        ],
+        "latency_ms": 0.08309999975608662,
+        "returned_candidates": true
+      },
+      {
+        "case": 92,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks",
+          "Declan Rice"
+        ],
+        "latency_ms": 0.06589999975403771,
+        "returned_candidates": true
+      },
+      {
+        "case": 93,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa",
+          "Welington"
+        ],
+        "latency_ms": 0.48970000352710485,
+        "returned_candidates": true
+      },
+      {
+        "case": 94,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Harry Wilson",
+          "Harry Maguire",
+          "Harry Winks",
+          "Bukayo Saka",
+          "Christopher Nkunku"
+        ],
+        "latency_ms": 0.0957000011112541,
+        "returned_candidates": true
+      },
+      {
+        "case": 95,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks",
+          "Declan Rice"
+        ],
+        "latency_ms": 0.1064000025507994,
+        "returned_candidates": true
+      },
+      {
+        "case": 96,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Robert Sánchez",
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks"
+        ],
+        "latency_ms": 0.47030000132508576,
+        "returned_candidates": true
+      },
+      {
+        "case": 97,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Antoine Semenyo"
+        ],
+        "latency_ms": 0.05419999797595665,
+        "returned_candidates": true
+      },
+      {
+        "case": 98,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Beto",
+          "Evanilson",
+          "Jorginho",
+          "Kepa",
+          "Welington"
+        ],
+        "latency_ms": 0.47429999540327117,
+        "returned_candidates": true
+      },
+      {
+        "case": 99,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Victor Kristiansen",
+          "Victor Lindelöf",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "latency_ms": 0.5000000019208528,
+        "returned_candidates": true
+      },
+      {
+        "case": 100,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks",
+          "Declan Rice"
+        ],
+        "latency_ms": 0.07609999738633633,
+        "returned_candidates": true
+      }
+    ],
+    "minilm_faiss": [
+      {
+        "case": 1,
+        "slice": "exact",
+        "expected": [
+          "Bukayo Saka"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Jakub Stolarczyk",
+          "Kostas Tsimikas",
+          "Boubakary Soumaré",
+          "Yukinari Sugawara"
+        ],
+        "latency_ms": 38.50860000238754,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 2,
+        "slice": "exact",
+        "expected": [
+          "David Raya"
+        ],
+        "retrieved": [
+          "David Raya",
+          "Tariq Lamptey",
+          "Jan Paul van Hecke",
+          "Aaron Ramsdale",
+          "Nathaniel Clyne"
+        ],
+        "latency_ms": 25.364200002513826,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 3,
+        "slice": "exact",
+        "expected": [
+          "Declan Rice"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Patrick Dorgu",
+          "Abdul Fatawu",
+          "Marcos Senesi",
+          "Leny Yoro"
+        ],
+        "latency_ms": 26.27520000532968,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 4,
+        "slice": "exact",
+        "expected": [
+          "William Saliba"
+        ],
+        "retrieved": [
+          "William Saliba",
+          "João Pedro",
+          "Brajan Gruda",
+          "Jack Hinshelwood",
+          "Georginio Rutter"
+        ],
+        "latency_ms": 33.155299999634735,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 5,
+        "slice": "exact",
+        "expected": [
+          "Ben White"
+        ],
+        "retrieved": [
+          "Ben White",
+          "Ben Johnson",
+          "Dan Burn",
+          "Luke Woolfenden",
+          "Conor Chaplin"
+        ],
+        "latency_ms": 30.259299994213507,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 6,
+        "slice": "exact",
+        "expected": [
+          "Kai Havertz"
+        ],
+        "retrieved": [
+          "Kai Havertz",
+          "Pablo Sarabia",
+          "Hwang Hee-Chan",
+          "Matz Sels",
+          "José Sá"
+        ],
+        "latency_ms": 29.973199998494238,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 7,
+        "slice": "exact",
+        "expected": [
+          "Leandro Trossard"
+        ],
+        "retrieved": [
+          "Leandro Trossard",
+          "Yehor Yarmoliuk",
+          "Ibrahim Sangaré",
+          "Destiny Udogie",
+          "Pedro Porro"
+        ],
+        "latency_ms": 24.397999994107522,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 8,
+        "slice": "exact",
+        "expected": [
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Ollie Watkins",
+          "Ollie Scarles",
+          "Nathan Wood",
+          "Adam Wharton",
+          "Morgan Gibbs-White"
+        ],
+        "latency_ms": 17.678899996099062,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 9,
+        "slice": "exact",
+        "expected": [
+          "Morgan Rogers"
+        ],
+        "retrieved": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White",
+          "Jefferson Lerma",
+          "Marcus Tavernier",
+          "Wes Burns"
+        ],
+        "latency_ms": 17.842999994172715,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 10,
+        "slice": "exact",
+        "expected": [
+          "Youri Tielemans"
+        ],
+        "retrieved": [
+          "Youri Tielemans",
+          "Adama Traoré",
+          "Toti Gomes",
+          "Guglielmo Vicario",
+          "Bernd Leno"
+        ],
+        "latency_ms": 19.70360000268556,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 11,
+        "slice": "exact",
+        "expected": [
+          "Pau Torres"
+        ],
+        "retrieved": [
+          "Pau Torres",
+          "Pedro Porro",
+          "Bernd Leno",
+          "Raúl Jiménez",
+          "Stefan Ortega"
+        ],
+        "latency_ms": 38.09230000479147,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 12,
+        "slice": "exact",
+        "expected": [
+          "Antoine Semenyo"
+        ],
+        "retrieved": [
+          "Antoine Semenyo",
+          "Nélson Semedo",
+          "Jean-Philippe Mateta",
+          "Anthony Elanga",
+          "Jefferson Lerma"
+        ],
+        "latency_ms": 34.565400004794355,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 13,
+        "slice": "exact",
+        "expected": [
+          "Justin Kluivert"
+        ],
+        "retrieved": [
+          "Justin Kluivert",
+          "Justin Devenny",
+          "James Justin",
+          "Caoimhín Kelleher",
+          "Filip Jørgensen"
+        ],
+        "latency_ms": 27.034000006096903,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 14,
+        "slice": "exact",
+        "expected": [
+          "Dean Huijsen"
+        ],
+        "retrieved": [
+          "Dean Huijsen",
+          "Raúl Jiménez",
+          "Martin Ødegaard",
+          "Dean Henderson",
+          "Kyle Walker"
+        ],
+        "latency_ms": 22.9170000020531,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 15,
+        "slice": "exact",
+        "expected": [
+          "Bryan Mbeumo"
+        ],
+        "retrieved": [
+          "Bryan Mbeumo",
+          "Kevin Danso",
+          "Daichi Kamada",
+          "Maxence Lacroix",
+          "Justin Devenny"
+        ],
+        "latency_ms": 23.421199999575038,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 16,
+        "slice": "exact",
+        "expected": [
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Yoane Wissa",
+          "Jota Silva",
+          "Aaron Wan-Bissaka",
+          "Ola Aina",
+          "Jamie Vardy"
+        ],
+        "latency_ms": 25.13310000358615,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 17,
+        "slice": "exact",
+        "expected": [
+          "Mikkel Damsgaard"
+        ],
+        "retrieved": [
+          "Mikkel Damsgaard",
+          "Martin Ødegaard",
+          "Tom Cairney",
+          "Josko Gvardiol",
+          "Rasmus Højlund"
+        ],
+        "latency_ms": 21.19959999981802,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 18,
+        "slice": "exact",
+        "expected": [
+          "Nathan Collins"
+        ],
+        "retrieved": [
+          "Nathan Collins",
+          "Nathan Wood",
+          "Nathan Aké",
+          "Kyle Walker-Peters",
+          "Kyle Walker"
+        ],
+        "latency_ms": 20.892799999273848,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 19,
+        "slice": "exact",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Jakub Kiwior",
+          "Ibrahima Konaté",
+          "Abdukodir Khusanov",
+          "Christopher Nkunku"
+        ],
+        "latency_ms": 27.272299994365312,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 20,
+        "slice": "exact",
+        "expected": [
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Lewis Dunk",
+          "Rico Lewis",
+          "Conor Coady",
+          "Myles Lewis-Skelly",
+          "Caleb Okoli"
+        ],
+        "latency_ms": 22.27169999969192,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 21,
+        "slice": "exact",
+        "expected": [
+          "Danny Welbeck"
+        ],
+        "retrieved": [
+          "Danny Welbeck",
+          "Ryan Gravenberch",
+          "Mark Flekken",
+          "Bobby De Cordova-Reid",
+          "Ederson"
+        ],
+        "latency_ms": 24.51679999649059,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 22,
+        "slice": "exact",
+        "expected": [
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer",
+          "Luke Woolfenden",
+          "Matty Cash",
+          "Ben Johnson"
+        ],
+        "latency_ms": 25.81829999689944,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 23,
+        "slice": "exact",
+        "expected": [
+          "Marc Cucurella"
+        ],
+        "retrieved": [
+          "Marc Cucurella",
+          "Nathaniel Clyne",
+          "Milos Kerkez",
+          "Marc Guéhi",
+          "Matheus Cunha"
+        ],
+        "latency_ms": 23.41290000185836,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 24,
+        "slice": "exact",
+        "expected": [
+          "Nicolas Jackson"
+        ],
+        "retrieved": [
+          "Nicolas Jackson",
+          "Alex Scott",
+          "Kevin Danso",
+          "John McGinn",
+          "Nathan Aké"
+        ],
+        "latency_ms": 19.40739999554353,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 25,
+        "slice": "exact",
+        "expected": [
+          "Eberechi Eze"
+        ],
+        "retrieved": [
+          "Eberechi Eze",
+          "Ezri Konsa",
+          "Ibrahima Konaté",
+          "Milos Kerkez",
+          "Gabriel Magalhães"
+        ],
+        "latency_ms": 21.435199996631127,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 26,
+        "slice": "exact",
+        "expected": [
+          "Adam Wharton"
+        ],
+        "retrieved": [
+          "Adam Wharton",
+          "Adam Smith",
+          "Adam Webster",
+          "Caleb Okoli",
+          "Ethan Nwaneri"
+        ],
+        "latency_ms": 22.197099999175407,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 27,
+        "slice": "exact",
+        "expected": [
+          "Jordan Ayew"
+        ],
+        "retrieved": [
+          "Jordan Ayew",
+          "Abdul Fatawu",
+          "Dean Huijsen",
+          "Gabriel Magalhães",
+          "Mohamed Salah"
+        ],
+        "latency_ms": 22.68049999838695,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 28,
+        "slice": "exact",
+        "expected": [
+          "Jordan Pickford"
+        ],
+        "retrieved": [
+          "Jordan Pickford",
+          "Jordan Ayew",
+          "Djed Spence",
+          "Tyrick Mitchell",
+          "Milos Kerkez"
+        ],
+        "latency_ms": 21.215100001427345,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 29,
+        "slice": "exact",
+        "expected": [
+          "James Tarkowski"
+        ],
+        "retrieved": [
+          "James Tarkowski",
+          "Andy Robertson",
+          "Timothy Castagne",
+          "James Justin",
+          "Maximilian Kilman"
+        ],
+        "latency_ms": 29.94520000356715,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 30,
+        "slice": "exact",
+        "expected": [
+          "Dwight McNeil"
+        ],
+        "retrieved": [
+          "Dwight McNeil",
+          "Kyle Walker",
+          "Andy Robertson",
+          "Jarrod Bowen",
+          "Emerson"
+        ],
+        "latency_ms": 25.14270000392571,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 31,
+        "slice": "exact",
+        "expected": [
+          "Antonee Robinson"
+        ],
+        "retrieved": [
+          "Antonee Robinson",
+          "Michael Kayode",
+          "Milos Kerkez",
+          "Kristoffer Ajer",
+          "Eddie Nketiah"
+        ],
+        "latency_ms": 18.744900000456255,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 32,
+        "slice": "exact",
+        "expected": [
+          "Emile Smith Rowe"
+        ],
+        "retrieved": [
+          "Emile Smith Rowe",
+          "Jacob Murphy",
+          "Oleksandr Zinchenko",
+          "Ollie Scarles",
+          "Bruno Guimarães"
+        ],
+        "latency_ms": 20.099200002732687,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 33,
+        "slice": "exact",
+        "expected": [
+          "Liam Delap"
+        ],
+        "retrieved": [
+          "Liam Delap",
+          "Conor Coady",
+          "Sean Longstaff",
+          "Luke Thomas",
+          "Conor Bradley"
+        ],
+        "latency_ms": 35.008799997740425,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 34,
+        "slice": "exact",
+        "expected": [
+          "Leif Davis"
+        ],
+        "retrieved": [
+          "Leif Davis",
+          "Jean-Ricner Bellegarde",
+          "Wesley Fofana",
+          "Levi Colwill",
+          "David Brooks"
+        ],
+        "latency_ms": 20.76909999595955,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 35,
+        "slice": "exact",
+        "expected": [
+          "Jamie Vardy"
+        ],
+        "retrieved": [
+          "Jamie Vardy",
+          "James Justin",
+          "Dean Huijsen",
+          "Caoimhín Kelleher",
+          "Tariq Lamptey"
+        ],
+        "latency_ms": 22.02390000456944,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 36,
+        "slice": "exact",
+        "expected": [
+          "Harry Winks"
+        ],
+        "retrieved": [
+          "Harry Winks",
+          "Mads Hermansen",
+          "Callum Hudson-Odoi",
+          "Morato",
+          "Nick Pope"
+        ],
+        "latency_ms": 19.961199999670498,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 37,
+        "slice": "exact",
+        "expected": [
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Mohamed Salah",
+          "William Saliba",
+          "Abdul Fatawu",
+          "Mikel Merino",
+          "David Raya"
+        ],
+        "latency_ms": 26.57010000257287,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 38,
+        "slice": "exact",
+        "expected": [
+          "Virgil van Dijk"
+        ],
+        "retrieved": [
+          "Virgil van Dijk",
+          "Manuel Akanji",
+          "Bart Verbruggen",
+          "Stefan Ortega",
+          "Kai Havertz"
+        ],
+        "latency_ms": 20.22650000435533,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 39,
+        "slice": "exact",
+        "expected": [
+          "Alexis Mac Allister"
+        ],
+        "retrieved": [
+          "Alexis Mac Allister",
+          "Konstantinos Mavropanos",
+          "Alex Scott",
+          "Dwight McNeil",
+          "Yukinari Sugawara"
+        ],
+        "latency_ms": 22.95369999774266,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 40,
+        "slice": "exact",
+        "expected": [
+          "Trent Alexander-Arnold"
+        ],
+        "retrieved": [
+          "Trent Alexander-Arnold",
+          "Nathan Collins",
+          "Adam Armstrong",
+          "Ryan Sessegnon",
+          "Timothy Castagne"
+        ],
+        "latency_ms": 21.457299997564405,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 41,
+        "slice": "exact",
+        "expected": [
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland",
+          "Bukayo Saka",
+          "Thomas Partey",
+          "Ilkay Gündogan",
+          "Marcus Tavernier"
+        ],
+        "latency_ms": 21.69560000038473,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 42,
+        "slice": "exact",
+        "expected": [
+          "Kevin De Bruyne"
+        ],
+        "retrieved": [
+          "Kevin De Bruyne",
+          "Kevin Danso",
+          "Kevin Schade",
+          "Ederson",
+          "Eddie Nketiah"
+        ],
+        "latency_ms": 17.89680000365479,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 43,
+        "slice": "exact",
+        "expected": [
+          "Phil Foden"
+        ],
+        "retrieved": [
+          "Phil Foden",
+          "Dominic Solanke",
+          "Nick Pope",
+          "Rodrigo Muniz",
+          "Dan Burn"
+        ],
+        "latency_ms": 19.986100000096485,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 44,
+        "slice": "exact",
+        "expected": [
+          "Bruno Fernandes"
+        ],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Bernd Leno",
+          "Timothy Castagne",
+          "Joachim Andersen",
+          "Reiss Nelson"
+        ],
+        "latency_ms": 23.596200000611134,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 45,
+        "slice": "exact",
+        "expected": [
+          "Harry Maguire"
+        ],
+        "retrieved": [
+          "Harry Maguire",
+          "Harry Winks",
+          "Jacob Murphy",
+          "Conor Chaplin",
+          "Harry Wilson"
+        ],
+        "latency_ms": 21.251400001347065,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 46,
+        "slice": "exact",
+        "expected": [
+          "Kobbie Mainoo"
+        ],
+        "retrieved": [
+          "Kobbie Mainoo",
+          "Kevin Schade",
+          "Kristoffer Ajer",
+          "Cody Gakpo",
+          "Murillo"
+        ],
+        "latency_ms": 20.68929999950342,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 47,
+        "slice": "exact",
+        "expected": [
+          "Alexander Isak"
+        ],
+        "retrieved": [
+          "Alexander Isak",
+          "Oleksandr Zinchenko",
+          "Antonín Kinsky",
+          "Alex Scott",
+          "David Raya"
+        ],
+        "latency_ms": 21.319699997548014,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 48,
+        "slice": "exact",
+        "expected": [
+          "Anthony Gordon"
+        ],
+        "retrieved": [
+          "Anthony Gordon",
+          "Andy Robertson",
+          "Antonee Robinson",
+          "Trent Alexander-Arnold",
+          "Conor Bradley"
+        ],
+        "latency_ms": 19.760499999392778,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 49,
+        "slice": "exact",
+        "expected": [
+          "Nick Pope"
+        ],
+        "retrieved": [
+          "Nick Pope",
+          "Mason Mount",
+          "Sam Johnstone",
+          "Stefan Ortega",
+          "Alex McCarthy"
+        ],
+        "latency_ms": 18.331600003875792,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 50,
+        "slice": "exact",
+        "expected": [
+          "Chris Wood"
+        ],
+        "retrieved": [
+          "Chris Wood",
+          "Nathan Wood",
+          "Victor Lindelöf",
+          "Ollie Scarles",
+          "Morato"
+        ],
+        "latency_ms": 21.268199998303317,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 51,
+        "slice": "exact",
+        "expected": [
+          "Morgan Gibbs-White"
+        ],
+        "retrieved": [
+          "Morgan Gibbs-White",
+          "Ben White",
+          "James Ward-Prowse",
+          "Reiss Nelson",
+          "Morgan Rogers"
+        ],
+        "latency_ms": 21.711499997763894,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 52,
+        "slice": "exact",
+        "expected": [
+          "Matz Sels"
+        ],
+        "retrieved": [
+          "Matz Sels",
+          "Lukasz Fabianski",
+          "Yves Bissouma",
+          "Alexander Isak",
+          "Jean-Philippe Mateta"
+        ],
+        "latency_ms": 26.09900000243215,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 53,
+        "slice": "exact",
+        "expected": [
+          "Tyler Dibling"
+        ],
+        "retrieved": [
+          "Tyler Dibling",
+          "Tyler Adams",
+          "Nathan Aké",
+          "Adam Smith",
+          "Nathan Wood"
+        ],
+        "latency_ms": 26.53670000290731,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 54,
+        "slice": "exact",
+        "expected": [
+          "Aaron Ramsdale"
+        ],
+        "retrieved": [
+          "Aaron Ramsdale",
+          "Andy Robertson",
+          "Trent Alexander-Arnold",
+          "Archie Gray",
+          "Danny Welbeck"
+        ],
+        "latency_ms": 20.01330000348389,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 55,
+        "slice": "exact",
+        "expected": [
+          "James Maddison"
+        ],
+        "retrieved": [
+          "James Maddison",
+          "Mads Hermansen",
+          "Evanilson",
+          "James Justin",
+          "Jamie Vardy"
+        ],
+        "latency_ms": 18.771700000797864,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 56,
+        "slice": "exact",
+        "expected": [
+          "Dominic Solanke"
+        ],
+        "retrieved": [
+          "Dominic Solanke",
+          "Phil Foden",
+          "Jurriën Timber",
+          "Nicolás Domínguez",
+          "Rico Lewis"
+        ],
+        "latency_ms": 18.57909999671392,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 57,
+        "slice": "exact",
+        "expected": [
+          "Jarrod Bowen"
+        ],
+        "retrieved": [
+          "Jarrod Bowen",
+          "Michael Kayode",
+          "Milos Kerkez",
+          "Destiny Udogie",
+          "Kristoffer Ajer"
+        ],
+        "latency_ms": 27.769599997554906,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 58,
+        "slice": "exact",
+        "expected": [
+          "Mohammed Kudus"
+        ],
+        "retrieved": [
+          "Mohammed Kudus",
+          "Ibrahima Konaté",
+          "Bernardo Silva",
+          "Wilfred Ndidi",
+          "Milos Kerkez"
+        ],
+        "latency_ms": 20.38650000031339,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 59,
+        "slice": "exact",
+        "expected": [
+          "Matheus Cunha"
+        ],
+        "retrieved": [
+          "Matheus Cunha",
+          "Konstantinos Mavropanos",
+          "Marc Cucurella",
+          "Wesley Fofana",
+          "Lukasz Fabianski"
+        ],
+        "latency_ms": 33.19090000150027,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 60,
+        "slice": "exact",
+        "expected": [
+          "Rayan Aït-Nouri"
+        ],
+        "retrieved": [
+          "Rayan Aït-Nouri",
+          "David Raya",
+          "Manuel Akanji",
+          "Iliman Ndiaye",
+          "Wilfred Ndidi"
+        ],
+        "latency_ms": 33.13909999997122,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 61,
+        "slice": "alias",
+        "expected": [
+          "Martin Ødegaard"
+        ],
+        "retrieved": [
+          "Martin Ødegaard",
+          "Jurriën Timber",
+          "Gabriel Magalhães",
+          "Dean Huijsen",
+          "Mikel Merino"
+        ],
+        "latency_ms": 22.289600005024113,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 62,
+        "slice": "alias",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Mats Wieffer",
+          "Adam Webster",
+          "Dean Huijsen",
+          "Matt O'Riley"
+        ],
+        "latency_ms": 27.1156999951927,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 63,
+        "slice": "alias",
+        "expected": [
+          "André Onana"
+        ],
+        "retrieved": [
+          "André Onana",
+          "David Raya",
+          "Amadou Onana",
+          "Luis Díaz",
+          "Stefan Ortega"
+        ],
+        "latency_ms": 24.57960000174353,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 64,
+        "slice": "alias",
+        "expected": [
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Ezri Konsa",
+          "Diego Carlos",
+          "Boubacar Kamara",
+          "Marco Asensio"
+        ],
+        "latency_ms": 22.71389999805251,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 65,
+        "slice": "alias",
+        "expected": [
+          "Darwin Núñez"
+        ],
+        "retrieved": [
+          "Darwin Núñez",
+          "Nicolás Domínguez",
+          "Morgan Gibbs-White",
+          "Callum Hudson-Odoi",
+          "Andy Robertson"
+        ],
+        "latency_ms": 24.04660000320291,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 66,
+        "slice": "alias",
+        "expected": [
+          "Bruno Guimarães"
+        ],
+        "retrieved": [
+          "Bruno Guimarães",
+          "Nick Pope",
+          "Anthony Gordon",
+          "Martin Dúbravka",
+          "Mark Travers"
+        ],
+        "latency_ms": 23.242999996000435,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 67,
+        "slice": "alias",
+        "expected": [
+          "Luis Díaz"
+        ],
+        "retrieved": [
+          "Luis Díaz",
+          "Joe Gomez",
+          "Emiliano Martínez",
+          "Trent Alexander-Arnold",
+          "Caoimhín Kelleher"
+        ],
+        "latency_ms": 27.17780000239145,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 68,
+        "slice": "alias",
+        "expected": [
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Enzo Fernández",
+          "Robert Sánchez",
+          "Konstantinos Mavropanos",
+          "Stefan Ortega",
+          "Virgil van Dijk"
+        ],
+        "latency_ms": 22.860600001877174,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 69,
+        "slice": "alias",
+        "expected": [
+          "Moisés Caicedo"
+        ],
+        "retrieved": [
+          "Moisés Caicedo",
+          "Rico Lewis",
+          "Riccardo Calafiori",
+          "Daniel Muñoz",
+          "Stefan Ortega"
+        ],
+        "latency_ms": 27.249099999608006,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 70,
+        "slice": "alias",
+        "expected": [
+          "Raúl Jiménez"
+        ],
+        "retrieved": [
+          "Raúl Jiménez",
+          "Rodrigo Gomes",
+          "Daniel Muñoz",
+          "João Gomes",
+          "Santiago Bueno"
+        ],
+        "latency_ms": 26.538100006291643,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 71,
+        "slice": "alias",
+        "expected": [
+          "Pervis Estupiñán"
+        ],
+        "retrieved": [
+          "Pervis Estupiñán",
+          "Welington",
+          "Lesley Ugochukwu",
+          "Adam Webster",
+          "Kamaldeen Sulemana"
+        ],
+        "latency_ms": 22.042200005671475,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 72,
+        "slice": "alias",
+        "expected": [
+          "Rúben Dias"
+        ],
+        "retrieved": [
+          "Rúben Dias",
+          "Jack Grealish",
+          "Stefan Ortega",
+          "Manuel Akanji",
+          "Nathan Aké"
+        ],
+        "latency_ms": 23.637499994947575,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 73,
+        "slice": "alias",
+        "expected": [
+          "Ilkay Gündogan"
+        ],
+        "retrieved": [
+          "Ilkay Gündogan",
+          "Stefan Ortega",
+          "Omar Marmoush",
+          "Abdukodir Khusanov",
+          "Ederson"
+        ],
+        "latency_ms": 25.647199996456038,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 74,
+        "slice": "alias",
+        "expected": [
+          "Emiliano Martínez"
+        ],
+        "retrieved": [
+          "Emiliano Martínez",
+          "Alisson Becker",
+          "Guido Rodríguez",
+          "Lisandro Martínez",
+          "Julián Araujo"
+        ],
+        "latency_ms": 24.57460000005085,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 75,
+        "slice": "alias",
+        "expected": [
+          "Lisandro Martínez"
+        ],
+        "retrieved": [
+          "Lisandro Martínez",
+          "Emiliano Martínez",
+          "Aaron Wan-Bissaka",
+          "Abdukodir Khusanov",
+          "Victor Lindelöf"
+        ],
+        "latency_ms": 26.84399999998277,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 76,
+        "slice": "alias",
+        "expected": [
+          "Marc Guéhi"
+        ],
+        "retrieved": [
+          "Marc Guéhi",
+          "Chris Richards",
+          "Dean Henderson",
+          "Jean-Philippe Mateta",
+          "Jordan Ayew"
+        ],
+        "latency_ms": 25.79379999951925,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 77,
+        "slice": "alias",
+        "expected": [
+          "Fabian Schär"
+        ],
+        "retrieved": [
+          "Fabian Schär",
+          "Kieran Trippier",
+          "Joelinton",
+          "Bruno Guimarães",
+          "Kevin Schade"
+        ],
+        "latency_ms": 23.26829999947222,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 78,
+        "slice": "alias",
+        "expected": [
+          "Jørgen Strand Larsen"
+        ],
+        "retrieved": [
+          "Jørgen Strand Larsen",
+          "Craig Dawson",
+          "Nélson Semedo",
+          "Jean-Ricner Bellegarde",
+          "Sepp van den Berg"
+        ],
+        "latency_ms": 34.2744000008679,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 79,
+        "slice": "alias",
+        "expected": [
+          "Son Heung-Min"
+        ],
+        "retrieved": [
+          "Milos Kerkez",
+          "Son Heung-Min",
+          "Pau Torres",
+          "Kevin Danso",
+          "Lucas Bergvall"
+        ],
+        "latency_ms": 33.50910000153817,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "all_evidence": true
+      },
+      {
+        "case": 80,
+        "slice": "alias",
+        "expected": [
+          "Lucas Paquetá"
+        ],
+        "retrieved": [
+          "Lucas Paquetá",
+          "Lukasz Fabianski",
+          "Jean-Clair Todibo",
+          "Konstantinos Mavropanos",
+          "Mohammed Kudus"
+        ],
+        "latency_ms": 24.405300006037578,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 81,
+        "slice": "comparison",
+        "expected": [
+          "Bukayo Saka",
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Mohamed Salah",
+          "Abdul Fatawu",
+          "William Saliba",
+          "Ibrahima Konaté"
+        ],
+        "latency_ms": 24.12420000473503,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 82,
+        "slice": "comparison",
+        "expected": [
+          "Alexander Isak",
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland",
+          "Alexander Isak",
+          "André Onana",
+          "Caoimhín Kelleher",
+          "Oleksandr Zinchenko"
+        ],
+        "latency_ms": 29.36770000087563,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 83,
+        "slice": "comparison",
+        "expected": [
+          "Kai Havertz",
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Ollie Watkins",
+          "Kai Havertz",
+          "Morgan Gibbs-White",
+          "Craig Dawson",
+          "Nathan Wood"
+        ],
+        "latency_ms": 21.37139999831561,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 84,
+        "slice": "comparison",
+        "expected": [
+          "Andy Robertson",
+          "Kostas Tsimikas"
+        ],
+        "retrieved": [
+          "Kostas Tsimikas",
+          "Andy Robertson",
+          "Dominik Szoboszlai",
+          "Trent Alexander-Arnold",
+          "Mats Wieffer"
+        ],
+        "latency_ms": 20.339999995485414,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 85,
+        "slice": "comparison",
+        "expected": [
+          "Amadou Onana",
+          "André Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Diego Carlos",
+          "Ezri Konsa",
+          "Lucas Digne",
+          "Boubacar Kamara"
+        ],
+        "latency_ms": 26.14789999643108,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "all_evidence": false
+      },
+      {
+        "case": 86,
+        "slice": "comparison",
+        "expected": [
+          "Declan Rice",
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Enzo Fernández",
+          "Stefan Ortega",
+          "Luis Díaz",
+          "Darwin Núñez"
+        ],
+        "latency_ms": 21.273100006510504,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 87,
+        "slice": "comparison",
+        "expected": [
+          "Gabriel Magalhães",
+          "William Saliba"
+        ],
+        "retrieved": [
+          "William Saliba",
+          "Gabriel Magalhães",
+          "Daichi Kamada",
+          "João Pedro",
+          "Yankuba Minteh"
+        ],
+        "latency_ms": 23.184100005892105,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 88,
+        "slice": "comparison",
+        "expected": [
+          "Jan Paul van Hecke",
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Jan Paul van Hecke",
+          "Tariq Lamptey",
+          "Lewis Dunk",
+          "Jan Bednarek",
+          "Kyle Walker-Peters"
+        ],
+        "latency_ms": 23.496200003137346,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 89,
+        "slice": "comparison",
+        "expected": [
+          "Chris Wood",
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Chris Wood",
+          "Nathan Wood",
+          "Yoane Wissa",
+          "Calvin Bassey",
+          "Aaron Wan-Bissaka"
+        ],
+        "latency_ms": 23.451200002455153,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 90,
+        "slice": "comparison",
+        "expected": [
+          "Bruno Fernandes",
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Cole Palmer",
+          "Timothy Castagne",
+          "Calvin Bassey",
+          "Reiss Nelson"
+        ],
+        "latency_ms": 24.02530000108527,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 91,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Kevin Danso",
+          "Justin Devenny",
+          "Marcos Senesi",
+          "Malo Gusto",
+          "Justin Kluivert"
+        ],
+        "latency_ms": 23.485199999413453,
+        "returned_candidates": true
+      },
+      {
+        "case": 92,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Jorginho",
+          "Rodrigo Bentancur",
+          "Malo Gusto",
+          "Enzo Fernández",
+          "Vladimír Coufal"
+        ],
+        "latency_ms": 23.175199996330775,
+        "returned_candidates": true
+      },
+      {
+        "case": 93,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Rico Lewis",
+          "James Justin",
+          "Victor Kristiansen",
+          "Luke Thomas",
+          "Conor Coady"
+        ],
+        "latency_ms": 24.052700005995575,
+        "returned_candidates": true
+      },
+      {
+        "case": 94,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Harry Winks",
+          "Callum Hudson-Odoi",
+          "Mads Hermansen",
+          "Fraser Forster",
+          "Harry Wilson"
+        ],
+        "latency_ms": 27.384300003177486,
+        "returned_candidates": true
+      },
+      {
+        "case": 95,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Reece James",
+          "Adam Webster",
+          "Victor Lindelöf",
+          "Djed Spence",
+          "Jamie Vardy"
+        ],
+        "latency_ms": 25.190599997586105,
+        "returned_candidates": true
+      },
+      {
+        "case": 96,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Lucas Bergvall",
+          "Lukasz Fabianski",
+          "Milos Kerkez",
+          "Oleksandr Zinchenko",
+          "Mikel Merino"
+        ],
+        "latency_ms": 31.403600005432963,
+        "returned_candidates": true
+      },
+      {
+        "case": 97,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Caoimhín Kelleher",
+          "Brajan Gruda",
+          "Robert Sánchez",
+          "Lukasz Fabianski",
+          "Jack Grealish"
+        ],
+        "latency_ms": 26.99910000228556,
+        "returned_candidates": true
+      },
+      {
+        "case": 98,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Tariq Lamptey",
+          "Mads Hermansen",
+          "Antonee Robinson",
+          "Ryan Sessegnon",
+          "Joël Veltman"
+        ],
+        "latency_ms": 20.250499997928273,
+        "returned_candidates": true
+      },
+      {
+        "case": 99,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Victor Lindelöf",
+          "Marco Asensio",
+          "Victor Kristiansen",
+          "William Saliba",
+          "Konstantinos Mavropanos"
+        ],
+        "latency_ms": 19.57820000097854,
+        "returned_candidates": true
+      },
+      {
+        "case": 100,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Vladimír Coufal",
+          "Lukasz Fabianski",
+          "Matz Sels",
+          "Milos Kerkez",
+          "Caoimhín Kelleher"
+        ],
+        "latency_ms": 22.322900003928225,
+        "returned_candidates": true
+      }
+    ],
+    "hybrid_rrf": [
+      {
+        "case": 1,
+        "slice": "exact",
+        "expected": [
+          "Bukayo Saka"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Kepa",
+          "Beto",
+          "Jakub Stolarczyk",
+          "Evanilson"
+        ],
+        "latency_ms": 37.065299999085255,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 2,
+        "slice": "exact",
+        "expected": [
+          "David Raya"
+        ],
+        "retrieved": [
+          "David Raya",
+          "Aaron Ramsdale",
+          "Alex McCarthy",
+          "David Brooks",
+          "Tariq Lamptey"
+        ],
+        "latency_ms": 25.690200003737118,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 3,
+        "slice": "exact",
+        "expected": [
+          "Declan Rice"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Dean Huijsen",
+          "Patrick Dorgu",
+          "Abdul Fatawu",
+          "Jesper Lindstrøm"
+        ],
+        "latency_ms": 23.375700002361555,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 4,
+        "slice": "exact",
+        "expected": [
+          "William Saliba"
+        ],
+        "retrieved": [
+          "William Saliba",
+          "Antoine Semenyo",
+          "Beto",
+          "João Pedro",
+          "Brajan Gruda"
+        ],
+        "latency_ms": 32.79199999815319,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 5,
+        "slice": "exact",
+        "expected": [
+          "Ben White"
+        ],
+        "retrieved": [
+          "Ben White",
+          "Ben Johnson",
+          "Ben Davies",
+          "Morgan Gibbs-White",
+          "Dan Burn"
+        ],
+        "latency_ms": 28.91710000403691,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 6,
+        "slice": "exact",
+        "expected": [
+          "Kai Havertz"
+        ],
+        "retrieved": [
+          "Kai Havertz",
+          "Pablo Sarabia",
+          "Hwang Hee-Chan",
+          "Matz Sels",
+          "José Sá"
+        ],
+        "latency_ms": 21.556599996984005,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 7,
+        "slice": "exact",
+        "expected": [
+          "Leandro Trossard"
+        ],
+        "retrieved": [
+          "Leandro Trossard",
+          "Yoane Wissa",
+          "Santiago Bueno",
+          "Dean Huijsen",
+          "Yehor Yarmoliuk"
+        ],
+        "latency_ms": 23.042299995722715,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 8,
+        "slice": "exact",
+        "expected": [
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Ollie Watkins",
+          "Ollie Scarles",
+          "Beto",
+          "Nathan Wood",
+          "Adam Wharton"
+        ],
+        "latency_ms": 22.427099997003097,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 9,
+        "slice": "exact",
+        "expected": [
+          "Morgan Rogers"
+        ],
+        "retrieved": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White",
+          "Jefferson Lerma",
+          "Marcus Tavernier",
+          "Wes Burns"
+        ],
+        "latency_ms": 22.083999996539205,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 10,
+        "slice": "exact",
+        "expected": [
+          "Youri Tielemans"
+        ],
+        "retrieved": [
+          "Youri Tielemans",
+          "Adama Traoré",
+          "Toti Gomes",
+          "Guglielmo Vicario",
+          "Bernd Leno"
+        ],
+        "latency_ms": 23.55610000086017,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 11,
+        "slice": "exact",
+        "expected": [
+          "Pau Torres"
+        ],
+        "retrieved": [
+          "Pau Torres",
+          "Antonee Robinson",
+          "Andreas Pereira",
+          "Beto",
+          "Pedro Porro"
+        ],
+        "latency_ms": 23.392299997794908,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 12,
+        "slice": "exact",
+        "expected": [
+          "Antoine Semenyo"
+        ],
+        "retrieved": [
+          "Antoine Semenyo",
+          "Nélson Semedo",
+          "Jean-Philippe Mateta",
+          "Anthony Elanga",
+          "Jefferson Lerma"
+        ],
+        "latency_ms": 25.313400001323316,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 13,
+        "slice": "exact",
+        "expected": [
+          "Justin Kluivert"
+        ],
+        "retrieved": [
+          "Justin Kluivert",
+          "James Justin",
+          "Justin Devenny",
+          "Caoimhín Kelleher",
+          "Filip Jørgensen"
+        ],
+        "latency_ms": 27.158199998666532,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 14,
+        "slice": "exact",
+        "expected": [
+          "Dean Huijsen"
+        ],
+        "retrieved": [
+          "Dean Huijsen",
+          "Dean Henderson",
+          "Raúl Jiménez",
+          "Beto",
+          "Martin Ødegaard"
+        ],
+        "latency_ms": 26.95059999678051,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 15,
+        "slice": "exact",
+        "expected": [
+          "Bryan Mbeumo"
+        ],
+        "retrieved": [
+          "Bryan Mbeumo",
+          "Beto",
+          "Kevin Danso",
+          "Daichi Kamada",
+          "Evanilson"
+        ],
+        "latency_ms": 22.094499996455852,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 16,
+        "slice": "exact",
+        "expected": [
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Yoane Wissa",
+          "Jota Silva",
+          "Aaron Wan-Bissaka",
+          "Ola Aina",
+          "Jamie Vardy"
+        ],
+        "latency_ms": 19.611100004112814,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 17,
+        "slice": "exact",
+        "expected": [
+          "Mikkel Damsgaard"
+        ],
+        "retrieved": [
+          "Mikkel Damsgaard",
+          "Alisson Becker",
+          "Alex Iwobi",
+          "Beto",
+          "Martin Ødegaard"
+        ],
+        "latency_ms": 26.597900003253017,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 18,
+        "slice": "exact",
+        "expected": [
+          "Nathan Collins"
+        ],
+        "retrieved": [
+          "Nathan Collins",
+          "Nathan Aké",
+          "Nathan Wood",
+          "Nathan Broadhead",
+          "Kyle Walker-Peters"
+        ],
+        "latency_ms": 20.0745000038296,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 19,
+        "slice": "exact",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Beto",
+          "Jakub Kiwior",
+          "Evanilson",
+          "Ibrahima Konaté"
+        ],
+        "latency_ms": 21.80150000640424,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 20,
+        "slice": "exact",
+        "expected": [
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Lewis Dunk",
+          "Lewis Cook",
+          "Rico Lewis",
+          "Myles Lewis-Skelly",
+          "Keane Lewis-Potter"
+        ],
+        "latency_ms": 20.15920000121696,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 21,
+        "slice": "exact",
+        "expected": [
+          "Danny Welbeck"
+        ],
+        "retrieved": [
+          "Danny Welbeck",
+          "Aaron Ramsdale",
+          "Welington",
+          "Alex Scott",
+          "Beto"
+        ],
+        "latency_ms": 21.426200000860263,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 22,
+        "slice": "exact",
+        "expected": [
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer",
+          "Beto",
+          "Luke Woolfenden",
+          "Evanilson"
+        ],
+        "latency_ms": 22.253299997828435,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 23,
+        "slice": "exact",
+        "expected": [
+          "Marc Cucurella"
+        ],
+        "retrieved": [
+          "Marc Cucurella",
+          "Marc Guéhi",
+          "Nathaniel Clyne",
+          "Milos Kerkez",
+          "Matheus Cunha"
+        ],
+        "latency_ms": 19.884399996954016,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 24,
+        "slice": "exact",
+        "expected": [
+          "Nicolas Jackson"
+        ],
+        "retrieved": [
+          "Nicolas Jackson",
+          "Nicolás Domínguez",
+          "Alex Scott",
+          "Adam Armstrong",
+          "Beto"
+        ],
+        "latency_ms": 20.927300000039395,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 25,
+        "slice": "exact",
+        "expected": [
+          "Eberechi Eze"
+        ],
+        "retrieved": [
+          "Eberechi Eze",
+          "Jorginho",
+          "Beto",
+          "Ezri Konsa",
+          "Evanilson"
+        ],
+        "latency_ms": 22.589899999729823,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 26,
+        "slice": "exact",
+        "expected": [
+          "Adam Wharton"
+        ],
+        "retrieved": [
+          "Adam Wharton",
+          "Adam Smith",
+          "Adam Webster",
+          "Adam Armstrong",
+          "Caleb Okoli"
+        ],
+        "latency_ms": 21.59650000248803,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 27,
+        "slice": "exact",
+        "expected": [
+          "Jordan Ayew"
+        ],
+        "retrieved": [
+          "Jordan Ayew",
+          "Jordan Pickford",
+          "Abdul Fatawu",
+          "Beto",
+          "Dean Huijsen"
+        ],
+        "latency_ms": 22.74530000431696,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 28,
+        "slice": "exact",
+        "expected": [
+          "Jordan Pickford"
+        ],
+        "retrieved": [
+          "Jordan Pickford",
+          "Jordan Ayew",
+          "Adam Smith",
+          "Alex Scott",
+          "Beto"
+        ],
+        "latency_ms": 20.69360000314191,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 29,
+        "slice": "exact",
+        "expected": [
+          "James Tarkowski"
+        ],
+        "retrieved": [
+          "James Tarkowski",
+          "James Justin",
+          "James Ward-Prowse",
+          "Andy Robertson",
+          "James Bree"
+        ],
+        "latency_ms": 28.55740000086371,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 30,
+        "slice": "exact",
+        "expected": [
+          "Dwight McNeil"
+        ],
+        "retrieved": [
+          "Dwight McNeil",
+          "Kyle Walker",
+          "Andy Robertson",
+          "Jarrod Bowen",
+          "Emerson"
+        ],
+        "latency_ms": 28.135699998529162,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 31,
+        "slice": "exact",
+        "expected": [
+          "Antonee Robinson"
+        ],
+        "retrieved": [
+          "Antonee Robinson",
+          "Beto",
+          "Michael Kayode",
+          "Evanilson",
+          "Milos Kerkez"
+        ],
+        "latency_ms": 20.929999998770654,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 32,
+        "slice": "exact",
+        "expected": [
+          "Emile Smith Rowe"
+        ],
+        "retrieved": [
+          "Emile Smith Rowe",
+          "Adam Smith",
+          "Jacob Murphy",
+          "Oleksandr Zinchenko",
+          "Ollie Scarles"
+        ],
+        "latency_ms": 19.39769999444252,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 33,
+        "slice": "exact",
+        "expected": [
+          "Liam Delap"
+        ],
+        "retrieved": [
+          "Liam Delap",
+          "Conor Coady",
+          "Sean Longstaff",
+          "Luke Thomas",
+          "Conor Bradley"
+        ],
+        "latency_ms": 20.56070000253385,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 34,
+        "slice": "exact",
+        "expected": [
+          "Leif Davis"
+        ],
+        "retrieved": [
+          "Leif Davis",
+          "Jean-Ricner Bellegarde",
+          "Wesley Fofana",
+          "Levi Colwill",
+          "David Brooks"
+        ],
+        "latency_ms": 19.986100000096485,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 35,
+        "slice": "exact",
+        "expected": [
+          "Jamie Vardy"
+        ],
+        "retrieved": [
+          "Jamie Vardy",
+          "Beto",
+          "James Justin",
+          "Dean Huijsen",
+          "Evanilson"
+        ],
+        "latency_ms": 35.397700004978105,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 36,
+        "slice": "exact",
+        "expected": [
+          "Harry Winks"
+        ],
+        "retrieved": [
+          "Harry Winks",
+          "Harry Wilson",
+          "Mads Hermansen",
+          "Callum Hudson-Odoi",
+          "Harry Maguire"
+        ],
+        "latency_ms": 21.328900002117734,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 37,
+        "slice": "exact",
+        "expected": [
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Mohamed Salah",
+          "William Saliba",
+          "Abdul Fatawu",
+          "Mikel Merino",
+          "David Raya"
+        ],
+        "latency_ms": 20.257500000298023,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 38,
+        "slice": "exact",
+        "expected": [
+          "Virgil van Dijk"
+        ],
+        "retrieved": [
+          "Virgil van Dijk",
+          "Micky van de Ven",
+          "Jan Paul van Hecke",
+          "Sepp van den Berg",
+          "Manuel Akanji"
+        ],
+        "latency_ms": 23.026400005619507,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 39,
+        "slice": "exact",
+        "expected": [
+          "Alexis Mac Allister"
+        ],
+        "retrieved": [
+          "Alexis Mac Allister",
+          "Alex Scott",
+          "Antonee Robinson",
+          "Beto",
+          "Konstantinos Mavropanos"
+        ],
+        "latency_ms": 22.727199997461867,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 40,
+        "slice": "exact",
+        "expected": [
+          "Trent Alexander-Arnold"
+        ],
+        "retrieved": [
+          "Trent Alexander-Arnold",
+          "Adam Armstrong",
+          "Andy Robertson",
+          "Alexander Isak",
+          "Nathan Collins"
+        ],
+        "latency_ms": 25.94390000012936,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 41,
+        "slice": "exact",
+        "expected": [
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland",
+          "Bukayo Saka",
+          "Thomas Partey",
+          "Ilkay Gündogan",
+          "Marcus Tavernier"
+        ],
+        "latency_ms": 20.489399998041335,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 42,
+        "slice": "exact",
+        "expected": [
+          "Kevin De Bruyne"
+        ],
+        "retrieved": [
+          "Kevin De Bruyne",
+          "Kevin Danso",
+          "Kevin Schade",
+          "Bobby De Cordova-Reid",
+          "Alisson Becker"
+        ],
+        "latency_ms": 24.95970000018133,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 43,
+        "slice": "exact",
+        "expected": [
+          "Phil Foden"
+        ],
+        "retrieved": [
+          "Phil Foden",
+          "Beto",
+          "Dominic Solanke",
+          "Evanilson",
+          "Nick Pope"
+        ],
+        "latency_ms": 20.498699996096548,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 44,
+        "slice": "exact",
+        "expected": [
+          "Bruno Fernandes"
+        ],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Bruno Guimarães",
+          "Bernd Leno",
+          "Mateus Fernandes",
+          "Timothy Castagne"
+        ],
+        "latency_ms": 20.383299997774884,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 45,
+        "slice": "exact",
+        "expected": [
+          "Harry Maguire"
+        ],
+        "retrieved": [
+          "Harry Maguire",
+          "Harry Winks",
+          "Harry Wilson",
+          "Kepa",
+          "Jacob Murphy"
+        ],
+        "latency_ms": 22.28800000011688,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 46,
+        "slice": "exact",
+        "expected": [
+          "Kobbie Mainoo"
+        ],
+        "retrieved": [
+          "Kobbie Mainoo",
+          "Kevin Schade",
+          "Kristoffer Ajer",
+          "Cody Gakpo",
+          "Murillo"
+        ],
+        "latency_ms": 19.700700002431404,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 47,
+        "slice": "exact",
+        "expected": [
+          "Alexander Isak"
+        ],
+        "retrieved": [
+          "Alexander Isak",
+          "Trent Alexander-Arnold",
+          "Oleksandr Zinchenko",
+          "Antonín Kinsky",
+          "Alex Scott"
+        ],
+        "latency_ms": 18.85279999987688,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 48,
+        "slice": "exact",
+        "expected": [
+          "Anthony Gordon"
+        ],
+        "retrieved": [
+          "Anthony Gordon",
+          "Anthony Elanga",
+          "Andy Robertson",
+          "Antonee Robinson",
+          "Trent Alexander-Arnold"
+        ],
+        "latency_ms": 19.403300000703894,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 49,
+        "slice": "exact",
+        "expected": [
+          "Nick Pope"
+        ],
+        "retrieved": [
+          "Nick Pope",
+          "Alex McCarthy",
+          "Beto",
+          "Mason Mount",
+          "Evanilson"
+        ],
+        "latency_ms": 18.838300005882047,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 50,
+        "slice": "exact",
+        "expected": [
+          "Chris Wood"
+        ],
+        "retrieved": [
+          "Chris Wood",
+          "Nathan Wood",
+          "Chris Richards",
+          "Alex Scott",
+          "Victor Lindelöf"
+        ],
+        "latency_ms": 23.12260000326205,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 51,
+        "slice": "exact",
+        "expected": [
+          "Morgan Gibbs-White"
+        ],
+        "retrieved": [
+          "Morgan Gibbs-White",
+          "Ben White",
+          "Morgan Rogers",
+          "James Ward-Prowse",
+          "Reiss Nelson"
+        ],
+        "latency_ms": 22.289499996986706,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 52,
+        "slice": "exact",
+        "expected": [
+          "Matz Sels"
+        ],
+        "retrieved": [
+          "Matz Sels",
+          "Alisson Becker",
+          "Beto",
+          "Lukasz Fabianski",
+          "Evanilson"
+        ],
+        "latency_ms": 27.073099998233374,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 53,
+        "slice": "exact",
+        "expected": [
+          "Tyler Dibling"
+        ],
+        "retrieved": [
+          "Tyler Dibling",
+          "Tyler Adams",
+          "Nathan Aké",
+          "Adam Smith",
+          "Nathan Wood"
+        ],
+        "latency_ms": 26.211699994746596,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 54,
+        "slice": "exact",
+        "expected": [
+          "Aaron Ramsdale"
+        ],
+        "retrieved": [
+          "Aaron Ramsdale",
+          "Aaron Wan-Bissaka",
+          "Aaron Cresswell",
+          "Andy Robertson",
+          "Adam Armstrong"
+        ],
+        "latency_ms": 21.991800000250805,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 55,
+        "slice": "exact",
+        "expected": [
+          "James Maddison"
+        ],
+        "retrieved": [
+          "James Maddison",
+          "James Justin",
+          "James Bree",
+          "Evanilson",
+          "Mads Hermansen"
+        ],
+        "latency_ms": 18.83339999767486,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 56,
+        "slice": "exact",
+        "expected": [
+          "Dominic Solanke"
+        ],
+        "retrieved": [
+          "Dominic Solanke",
+          "Dominic Calvert-Lewin",
+          "Phil Foden",
+          "Beto",
+          "Jurriën Timber"
+        ],
+        "latency_ms": 22.422800000640564,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 57,
+        "slice": "exact",
+        "expected": [
+          "Jarrod Bowen"
+        ],
+        "retrieved": [
+          "Jarrod Bowen",
+          "Michael Kayode",
+          "Milos Kerkez",
+          "Destiny Udogie",
+          "Kristoffer Ajer"
+        ],
+        "latency_ms": 32.257699996989686,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 58,
+        "slice": "exact",
+        "expected": [
+          "Mohammed Kudus"
+        ],
+        "retrieved": [
+          "Mohammed Kudus",
+          "Ibrahima Konaté",
+          "Bernardo Silva",
+          "Wilfred Ndidi",
+          "Milos Kerkez"
+        ],
+        "latency_ms": 22.062100004404783,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 59,
+        "slice": "exact",
+        "expected": [
+          "Matheus Cunha"
+        ],
+        "retrieved": [
+          "Matheus Cunha",
+          "Jorginho",
+          "Matheus Nunes",
+          "Konstantinos Mavropanos",
+          "Beto"
+        ],
+        "latency_ms": 22.725000002537854,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 60,
+        "slice": "exact",
+        "expected": [
+          "Rayan Aït-Nouri"
+        ],
+        "retrieved": [
+          "Rayan Aït-Nouri",
+          "David Raya",
+          "Manuel Akanji",
+          "Iliman Ndiaye",
+          "Wilfred Ndidi"
+        ],
+        "latency_ms": 23.322399996686727,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 61,
+        "slice": "alias",
+        "expected": [
+          "Martin Ødegaard"
+        ],
+        "retrieved": [
+          "Martin Ødegaard",
+          "Gabriel Magalhães",
+          "Jurriën Timber",
+          "Ethan Nwaneri",
+          "Mikel Merino"
+        ],
+        "latency_ms": 24.396000000706408,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 62,
+        "slice": "alias",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Kaoru Mitoma",
+          "Adam Webster",
+          "Mats Wieffer",
+          "Bart Verbruggen",
+          "Georginio Rutter"
+        ],
+        "latency_ms": 26.00969999912195,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 63,
+        "slice": "alias",
+        "expected": [
+          "André Onana"
+        ],
+        "retrieved": [
+          "André Onana",
+          "Amadou Onana",
+          "Bruno Guimarães",
+          "André",
+          "David Raya"
+        ],
+        "latency_ms": 26.069399995321874,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 64,
+        "slice": "alias",
+        "expected": [
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Diego Carlos",
+          "Boubacar Kamara",
+          "Ezri Konsa",
+          "Axel Disasi"
+        ],
+        "latency_ms": 26.46120000281371,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 65,
+        "slice": "alias",
+        "expected": [
+          "Darwin Núñez"
+        ],
+        "retrieved": [
+          "Darwin Núñez",
+          "Andy Robertson",
+          "Joe Gomez",
+          "Luis Díaz",
+          "Alexis Mac Allister"
+        ],
+        "latency_ms": 21.626800000376534,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 66,
+        "slice": "alias",
+        "expected": [
+          "Bruno Guimarães"
+        ],
+        "retrieved": [
+          "Bruno Guimarães",
+          "Anthony Gordon",
+          "Fabian Schär",
+          "Nick Pope",
+          "Martin Dúbravka"
+        ],
+        "latency_ms": 25.423599996429402,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 67,
+        "slice": "alias",
+        "expected": [
+          "Luis Díaz"
+        ],
+        "retrieved": [
+          "Luis Díaz",
+          "Caoimhín Kelleher",
+          "Conor Bradley",
+          "Joe Gomez",
+          "Trent Alexander-Arnold"
+        ],
+        "latency_ms": 22.061800002120435,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 68,
+        "slice": "alias",
+        "expected": [
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Enzo Fernández",
+          "Robert Sánchez",
+          "Pedro Neto",
+          "Roméo Lavia",
+          "Wesley Fofana"
+        ],
+        "latency_ms": 26.51750000222819,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 69,
+        "slice": "alias",
+        "expected": [
+          "Moisés Caicedo"
+        ],
+        "retrieved": [
+          "Moisés Caicedo",
+          "Rico Lewis",
+          "Riccardo Calafiori",
+          "Daniel Muñoz",
+          "Stefan Ortega"
+        ],
+        "latency_ms": 23.227799996675458,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 70,
+        "slice": "alias",
+        "expected": [
+          "Raúl Jiménez"
+        ],
+        "retrieved": [
+          "Raúl Jiménez",
+          "Rodrigo Gomes",
+          "Daniel Muñoz",
+          "João Gomes",
+          "Santiago Bueno"
+        ],
+        "latency_ms": 22.178200000780635,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 71,
+        "slice": "alias",
+        "expected": [
+          "Pervis Estupiñán"
+        ],
+        "retrieved": [
+          "Pervis Estupiñán",
+          "Adam Webster",
+          "Bart Verbruggen",
+          "Brajan Gruda",
+          "Mats Wieffer"
+        ],
+        "latency_ms": 23.999999997613486,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 72,
+        "slice": "alias",
+        "expected": [
+          "Rúben Dias"
+        ],
+        "retrieved": [
+          "Rúben Dias",
+          "Abdukodir Khusanov",
+          "Jack Grealish",
+          "Josko Gvardiol",
+          "John Stones"
+        ],
+        "latency_ms": 23.59920000162674,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 73,
+        "slice": "alias",
+        "expected": [
+          "Ilkay Gündogan"
+        ],
+        "retrieved": [
+          "Ilkay Gündogan",
+          "Ederson",
+          "Abdukodir Khusanov",
+          "Savinho",
+          "Erling Haaland"
+        ],
+        "latency_ms": 27.0301999989897,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 74,
+        "slice": "alias",
+        "expected": [
+          "Emiliano Martínez"
+        ],
+        "retrieved": [
+          "Emiliano Martínez",
+          "Lisandro Martínez",
+          "Alisson Becker",
+          "Beto",
+          "Guido Rodríguez"
+        ],
+        "latency_ms": 29.225899997982197,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 75,
+        "slice": "alias",
+        "expected": [
+          "Lisandro Martínez"
+        ],
+        "retrieved": [
+          "Lisandro Martínez",
+          "Emiliano Martínez",
+          "Casemiro",
+          "Diogo Dalot",
+          "Aaron Wan-Bissaka"
+        ],
+        "latency_ms": 24.9688000039896,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 76,
+        "slice": "alias",
+        "expected": [
+          "Marc Guéhi"
+        ],
+        "retrieved": [
+          "Marc Guéhi",
+          "Chris Richards",
+          "Dean Henderson",
+          "Daniel Muñoz",
+          "Daichi Kamada"
+        ],
+        "latency_ms": 21.663300001819152,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 77,
+        "slice": "alias",
+        "expected": [
+          "Fabian Schär"
+        ],
+        "retrieved": [
+          "Fabian Schär",
+          "Joelinton",
+          "Bruno Guimarães",
+          "Kieran Trippier",
+          "Jacob Murphy"
+        ],
+        "latency_ms": 20.89449999766657,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 78,
+        "slice": "alias",
+        "expected": [
+          "Jørgen Strand Larsen"
+        ],
+        "retrieved": [
+          "Jørgen Strand Larsen",
+          "Craig Dawson",
+          "Nélson Semedo",
+          "Jean-Ricner Bellegarde",
+          "Sepp van den Berg"
+        ],
+        "latency_ms": 23.83659999759402,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 79,
+        "slice": "alias",
+        "expected": [
+          "Son Heung-Min"
+        ],
+        "retrieved": [
+          "Son Heung-Min",
+          "Milos Kerkez",
+          "Beto",
+          "Evanilson",
+          "Pau Torres"
+        ],
+        "latency_ms": 24.493000004440546,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 80,
+        "slice": "alias",
+        "expected": [
+          "Lucas Paquetá"
+        ],
+        "retrieved": [
+          "Lucas Paquetá",
+          "Lukasz Fabianski",
+          "Konstantinos Mavropanos",
+          "Emerson",
+          "Guido Rodríguez"
+        ],
+        "latency_ms": 31.77510000386974,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 81,
+        "slice": "comparison",
+        "expected": [
+          "Bukayo Saka",
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Mohamed Salah",
+          "Antoine Semenyo",
+          "Abdul Fatawu",
+          "Beto"
+        ],
+        "latency_ms": 28.730199999699835,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 82,
+        "slice": "comparison",
+        "expected": [
+          "Alexander Isak",
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Erling Haaland",
+          "Alexander Isak",
+          "Alex Scott",
+          "André Onana",
+          "Trent Alexander-Arnold"
+        ],
+        "latency_ms": 22.901699994690716,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 83,
+        "slice": "comparison",
+        "expected": [
+          "Kai Havertz",
+          "Ollie Watkins"
+        ],
+        "retrieved": [
+          "Kai Havertz",
+          "Ollie Watkins",
+          "Ollie Scarles",
+          "Morgan Gibbs-White",
+          "Beto"
+        ],
+        "latency_ms": 24.562800004787277,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 84,
+        "slice": "comparison",
+        "expected": [
+          "Andy Robertson",
+          "Kostas Tsimikas"
+        ],
+        "retrieved": [
+          "Andy Robertson",
+          "Kostas Tsimikas",
+          "Alisson Becker",
+          "Dominik Szoboszlai",
+          "Ibrahima Konaté"
+        ],
+        "latency_ms": 27.91319999960251,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 85,
+        "slice": "comparison",
+        "expected": [
+          "Amadou Onana",
+          "André Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Diego Carlos",
+          "Axel Disasi",
+          "Boubacar Kamara",
+          "Ezri Konsa"
+        ],
+        "latency_ms": 21.850600001926068,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "all_evidence": false
+      },
+      {
+        "case": 86,
+        "slice": "comparison",
+        "expected": [
+          "Declan Rice",
+          "Enzo Fernández"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Enzo Fernández",
+          "Mateo Kovacic",
+          "Dean Huijsen",
+          "Stefan Ortega"
+        ],
+        "latency_ms": 26.38450000085868,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 87,
+        "slice": "comparison",
+        "expected": [
+          "Gabriel Magalhães",
+          "William Saliba"
+        ],
+        "retrieved": [
+          "Gabriel Magalhães",
+          "William Saliba",
+          "Gabriel Martinelli",
+          "Daichi Kamada",
+          "Gabriel Jesus"
+        ],
+        "latency_ms": 24.275299998407718,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 88,
+        "slice": "comparison",
+        "expected": [
+          "Jan Paul van Hecke",
+          "Lewis Dunk"
+        ],
+        "retrieved": [
+          "Jan Paul van Hecke",
+          "Lewis Dunk",
+          "Adam Webster",
+          "Bart Verbruggen",
+          "Jack Hinshelwood"
+        ],
+        "latency_ms": 23.58010000170907,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 89,
+        "slice": "comparison",
+        "expected": [
+          "Chris Wood",
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Chris Wood",
+          "Yoane Wissa",
+          "Nathan Wood",
+          "Chris Richards",
+          "Calvin Bassey"
+        ],
+        "latency_ms": 23.772200001985766,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 90,
+        "slice": "comparison",
+        "expected": [
+          "Bruno Fernandes",
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Cole Palmer",
+          "Alex Palmer",
+          "Bruno Guimarães",
+          "Adama Traoré"
+        ],
+        "latency_ms": 23.164799997175578,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 91,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Declan Rice",
+          "James Justin",
+          "Bukayo Saka",
+          "Kevin Danso",
+          "Christopher Nkunku"
+        ],
+        "latency_ms": 25.32480000081705,
+        "returned_candidates": true
+      },
+      {
+        "case": 92,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Jorginho",
+          "Christopher Nkunku",
+          "Rodrigo Bentancur",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 22.45540000149049,
+        "returned_candidates": true
+      },
+      {
+        "case": 93,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Antonee Robinson",
+          "Beto",
+          "Rico Lewis",
+          "Evanilson",
+          "James Justin"
+        ],
+        "latency_ms": 23.305800001253374,
+        "returned_candidates": true
+      },
+      {
+        "case": 94,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Harry Winks",
+          "Harry Wilson",
+          "Callum Hudson-Odoi",
+          "Harry Maguire",
+          "Mads Hermansen"
+        ],
+        "latency_ms": 25.449900000239722,
+        "returned_candidates": true
+      },
+      {
+        "case": 95,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Reece James",
+          "Adam Webster",
+          "Christopher Nkunku",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 27.116500001284294,
+        "returned_candidates": true
+      },
+      {
+        "case": 96,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Robert Sánchez",
+          "Gabriel Magalhães",
+          "Lucas Bergvall",
+          "Bukayo Saka",
+          "Lukasz Fabianski"
+        ],
+        "latency_ms": 28.902799997013062,
+        "returned_candidates": true
+      },
+      {
+        "case": 97,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Antoine Semenyo",
+          "Caoimhín Kelleher",
+          "Brajan Gruda",
+          "Robert Sánchez",
+          "Lukasz Fabianski"
+        ],
+        "latency_ms": 24.558000004617497,
+        "returned_candidates": true
+      },
+      {
+        "case": 98,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Aaron Ramsdale",
+          "Antonee Robinson",
+          "Beto",
+          "Tariq Lamptey",
+          "Evanilson"
+        ],
+        "latency_ms": 21.892400000069756,
+        "returned_candidates": true
+      },
+      {
+        "case": 99,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Victor Lindelöf",
+          "Victor Kristiansen",
+          "Beto",
+          "Jorginho",
+          "Marco Asensio"
+        ],
+        "latency_ms": 22.292200002993923,
+        "returned_candidates": true
+      },
+      {
+        "case": 100,
+        "slice": "unsupported",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Vladimír Coufal",
+          "Christopher Nkunku",
+          "Lukasz Fabianski",
+          "Cody Gakpo"
+        ],
+        "latency_ms": 32.6917999991565,
+        "returned_candidates": true
+      }
+    ]
+  }
+}

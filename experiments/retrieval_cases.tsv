@@ -1,0 +1,101 @@
+slice	query	players
+exact	What were Bukayo Saka's assists in the snapshot?	Bukayo Saka
+exact	Show me David Raya's club and listed position.	David Raya
+exact	How much did Declan Rice carry the ball per 90?	Declan Rice
+exact	What was William Saliba's pass completion?	William Saliba
+exact	What did Ben White do in aerial duels per 90?	Ben White
+exact	Which team is Kai Havertz listed under?	Kai Havertz
+exact	How often did Leandro Trossard shoot per 90?	Leandro Trossard
+exact	How many assists did Ollie Watkins record?	Ollie Watkins
+exact	Give me Morgan Rogers' shooting numbers.	Morgan Rogers
+exact	Show Youri Tielemans' distribution stats.	Youri Tielemans
+exact	Which position is Pau Torres assigned?	Pau Torres
+exact	How many times did Antoine Semenyo score?	Antoine Semenyo
+exact	What is Justin Kluivert's goal rate?	Justin Kluivert
+exact	How often did Dean Huijsen intercept passes?	Dean Huijsen
+exact	Give me Bryan Mbeumo's goals and assists.	Bryan Mbeumo
+exact	How often did Yoane Wissa shoot?	Yoane Wissa
+exact	Which club was Mikkel Damsgaard recorded with?	Mikkel Damsgaard
+exact	Show Nathan Collins' defensive work.	Nathan Collins
+exact	How many goals did Kaoru Mitoma score?	Kaoru Mitoma
+exact	What were Lewis Dunk's aerial duel numbers?	Lewis Dunk
+exact	Show Danny Welbeck's conversion rate.	Danny Welbeck
+exact	How many chances did Cole Palmer set up through assists?	Cole Palmer
+exact	Where did Marc Cucurella play in this snapshot?	Marc Cucurella
+exact	Show Nicolas Jackson's shots on target.	Nicolas Jackson
+exact	How many goals did Eberechi Eze score?	Eberechi Eze
+exact	What does Adam Wharton's passing look like?	Adam Wharton
+exact	Tell me how many goals Jordan Ayew scored.	Jordan Ayew
+exact	Which position was Jordan Pickford listed at?	Jordan Pickford
+exact	How often did James Tarkowski win an aerial duel per 90?	James Tarkowski
+exact	Show Dwight McNeil's crossing frequency.	Dwight McNeil
+exact	What were Antonee Robinson's assists?	Antonee Robinson
+exact	Get Emile Smith Rowe's goal total.	Emile Smith Rowe
+exact	Show Liam Delap's shot volume.	Liam Delap
+exact	How often did Leif Davis cross?	Leif Davis
+exact	How many goals did Jamie Vardy score?	Jamie Vardy
+exact	Get Harry Winks' pass completion percentage.	Harry Winks
+exact	What is Mohamed Salah's goal rate?	Mohamed Salah
+exact	Show Virgil van Dijk's aerial duel rate.	Virgil van Dijk
+exact	How many assists did Alexis Mac Allister log?	Alexis Mac Allister
+exact	Which position did Trent Alexander-Arnold have in the table?	Trent Alexander-Arnold
+exact	Give Erling Haaland's shooting totals.	Erling Haaland
+exact	What was Kevin De Bruyne's through-ball frequency?	Kevin De Bruyne
+exact	How many goals were credited to Phil Foden?	Phil Foden
+exact	Show Bruno Fernandes' passing and assists.	Bruno Fernandes
+exact	What was Harry Maguire's aerial duel rate?	Harry Maguire
+exact	How frequently did Kobbie Mainoo tackle?	Kobbie Mainoo
+exact	Get Alexander Isak's finishing numbers.	Alexander Isak
+exact	How often did Anthony Gordon carry the ball?	Anthony Gordon
+exact	Which club is Nick Pope listed with?	Nick Pope
+exact	How many goals did Chris Wood score?	Chris Wood
+exact	Show Morgan Gibbs-White's assist rate.	Morgan Gibbs-White
+exact	Which club is Matz Sels listed under?	Matz Sels
+exact	What does Tyler Dibling's shot volume look like?	Tyler Dibling
+exact	What was Aaron Ramsdale's listed position?	Aaron Ramsdale
+exact	Show James Maddison's assists.	James Maddison
+exact	How many shots on target did Dominic Solanke record?	Dominic Solanke
+exact	What is Jarrod Bowen's goal rate?	Jarrod Bowen
+exact	How often did Mohammed Kudus carry forward?	Mohammed Kudus
+exact	How many goals did Matheus Cunha score?	Matheus Cunha
+exact	What is Rayan Aït-Nouri's crossing rate?	Rayan Aït-Nouri
+alias	How many assists did Odegaard have for Arsenal?	Martin Ødegaard
+alias	How was the Brighton winger Mitoma at making forward carries?	Kaoru Mitoma
+alias	Show Man United keeper Andre Onana's profile.	André Onana
+alias	Which position is Villa's Onana listed at?	Amadou Onana
+alias	What were Liverpool forward Darwin Nunez's shooting numbers?	Darwin Núñez
+alias	How many assists did Bruno G get at Newcastle?	Bruno Guimarães
+alias	Get Luis Diaz's goals for Liverpool.	Luis Díaz
+alias	What was Chelsea midfielder Enzo Fernandez's passing accuracy?	Enzo Fernández
+alias	How often did Moises Caicedo make an interception?	Moisés Caicedo
+alias	Show Raul Jimenez's shot and goal counts.	Raúl Jiménez
+alias	Show full-back Estupinan's assist rate for Brighton.	Pervis Estupiñán
+alias	What were Man City's Ruben Dias' aerial numbers?	Rúben Dias
+alias	What did Man City's Gundogan produce in assists?	Ilkay Gündogan
+alias	Which club is Emiliano Martinez attached to in the dataset?	Emiliano Martínez
+alias	Show United defender Lisandro Martinez's duel numbers.	Lisandro Martínez
+alias	What was Crystal Palace defender Guehi's tackle rate?	Marc Guéhi
+alias	What's Newcastle defender Fabian Schar's passing percentage?	Fabian Schär
+alias	How often did Wolves' Jorgen Strand Larsen score?	Jørgen Strand Larsen
+alias	How many goals did Spurs' Son get?	Son Heung-Min
+alias	How many assists did West Ham midfielder Paqueta record?	Lucas Paquetá
+comparison	Compare assists for Mohamed Salah and Bukayo Saka.	Mohamed Salah|Bukayo Saka
+comparison	Show Erling Haaland and Alexander Isak's goals side by side.	Erling Haaland|Alexander Isak
+comparison	Compare Kai Havertz and Ollie Watkins on shot volume.	Kai Havertz|Ollie Watkins
+comparison	How do Liverpool's Robertson and Tsimikas compare for crosses?	Andy Robertson|Kostas Tsimikas
+comparison	Pull both Onanas, United's keeper and Villa's midfielder.	Amadou Onana|André Onana
+comparison	Compare touches per 90 for Declan Rice and Enzo Fernandez.	Declan Rice|Enzo Fernández
+comparison	Compare the aerial duels of Saliba and Gabriel Magalhaes.	William Saliba|Gabriel Magalhães
+comparison	Give pass completion for Brighton's Dunk and van Hecke.	Lewis Dunk|Jan Paul van Hecke
+comparison	Find goal totals for Chris Wood and Yoane Wissa.	Chris Wood|Yoane Wissa
+comparison	Which of Cole Palmer and Bruno Fernandes recorded more assists?	Cole Palmer|Bruno Fernandes
+unsupported	What is Kylian Mbappe's Premier League goal total for 2024/25?
+unsupported	What were Lionel Messi's Premier League stats in 2024/25?
+unsupported	How many assists did Vinicius Junior record in this league snapshot?
+unsupported	Show Harry Kane's Premier League shot volume for 2024/25.
+unsupported	Can you give me Jude Bellingham's Premier League profile for 2024/25?
+unsupported	How many Premier League goals did Robert Lewandowski score in 2024/25?
+unsupported	Show Antoine Griezmann's latest numbers in this Premier League dataset.
+unsupported	Where is Lamine Yamal in the Premier League player table?
+unsupported	How many Premier League goals did Victor Osimhen score in the snapshot?
+unsupported	Pull the 2024/25 Premier League profile of Florian Wirtz.

@@ -29,6 +29,12 @@ content, and current football web context before writing the answer.
 The current modelling population contains approximately 397 Premier League
 players from the 2024/25 season after a 450-minute minimum filter.
 
+## Evaluation
+
+The [reproducible evaluation](experiments/README.md) compares BM25, MiniLM with
+FAISS, and hybrid retrieval on 100 snapshot questions. It also includes a local
+answer audit for claim-level citations and abstention when evidence is missing.
+
 ## Architecture
 
 ```mermaid

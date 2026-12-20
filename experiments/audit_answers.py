@@ -16,7 +16,7 @@ from evaluate_retrieval import load_cases
 # One-based row IDs from retrieval_cases.tsv, excluding the header.
 AUDIT_FIELDS = {
     1: ("Assists",), 2: ("Club", "Position"), 8: ("Assists",), 15: ("Goals", "Assists"),
-    21: ("Conversion %",), 37: ("Goals_per90",), 44: ("Assists",), 61: ("Assists",),
+    21: ("Conversion %",), 37: ("Goals_per90",), 44: ("Assists", "Passes%"), 61: ("Assists",),
     68: ("Passes%",), 81: ("Assists",), 82: ("Goals",), 89: ("Goals",),
     91: (), 92: (), 94: (), 96: (),
 }
@@ -81,6 +81,21 @@ def grade(claims, sources, required):
     }
 
 
+def guarded_evaluation(evaluation, required):
+    """Filter only on citation support, then score the surviving output."""
+    if evaluation.get("invalid_output"):
+        return {"claims": [], "correct": False, "abstained": False}
+    supported = [
+        claim for claim in evaluation["claims"] if claim["citation_supports_claim"]
+    ]
+    supported_pairs = {(claim["player"], claim["field"]) for claim in supported}
+    return {
+        "claims": supported,
+        "correct": supported_pairs == required,
+        "abstained": not supported,
+    }
+
+
 def run(retrieval_file, method, model, port):
     with requests.Session() as session:
         session.trust_env = False
@@ -136,6 +151,7 @@ def audit(session, retrieval_file, method, model, port):
             "output_tokens": output.get("eval_count"),
             "model_output": output["response"],
             **evaluation,
+            "citation_filtered": guarded_evaluation(evaluation, required),
         })
         print(f"case={number} correct={evaluation['correct']} duration_sec={elapsed:.2f}", flush=True)
 
@@ -151,6 +167,12 @@ def audit(session, retrieval_file, method, model, port):
         "supported_claims": sum(claim["citation_supports_claim"] for claim in claims),
         "unsupported_queries": len(negatives),
         "correct_abstentions": sum(record["abstained"] for record in negatives),
+        "citation_filtered_correct": sum(
+            record["citation_filtered"]["correct"] for record in records
+        ),
+        "citation_filtered_abstentions": sum(
+            record["citation_filtered"]["abstained"] for record in negatives
+        ),
         "p50_duration_sec": statistics.median(record["duration_sec"] for record in records),
         "records": records,
     }

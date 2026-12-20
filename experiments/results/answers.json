@@ -1,0 +1,827 @@
+{
+  "model": "qwen3.5:4b",
+  "retrieval": "bm25",
+  "paid_api_cost": 0,
+  "answers": 16,
+  "correct": 14,
+  "claims": 20,
+  "supported_claims": 18,
+  "unsupported_queries": 4,
+  "correct_abstentions": 2,
+  "p50_duration_sec": 21.262248700000782,
+  "records": [
+    {
+      "case": 1,
+      "query": "What were Bukayo Saka's assists in the snapshot?",
+      "citation_to_player": {
+        "1": "Bukayo Saka",
+        "2": "Beto",
+        "3": "Evanilson",
+        "4": "Jorginho",
+        "5": "Kepa"
+      },
+      "expected_player_fields": [
+        [
+          "Bukayo Saka",
+          "Assists"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 30.80645060000097,
+      "input_tokens": 496,
+      "output_tokens": 35,
+      "model_output": "{\"claims\": [{\"player\": \"Bukayo Saka\", \"field\": \"Assists\", \"value\": 10, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Bukayo Saka",
+          "field": "Assists",
+          "value": 10,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Bukayo Saka",
+            "field": "Assists",
+            "value": 10,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 2,
+      "query": "Show me David Raya's club and listed position.",
+      "citation_to_player": {
+        "1": "David Raya",
+        "2": "David Brooks",
+        "3": "Beto",
+        "4": "Evanilson",
+        "5": "Jorginho"
+      },
+      "expected_player_fields": [
+        [
+          "David Raya",
+          "Club"
+        ],
+        [
+          "David Raya",
+          "Position"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 27.592003099998692,
+      "input_tokens": 489,
+      "output_tokens": 57,
+      "model_output": "{\"claims\": [{\"player\": \"David Raya\", \"field\": \"Club\", \"value\": \"Arsenal\", \"citation\": 1}, {\"player\": \"David Raya\", \"field\": \"Position\", \"value\": \"GKP\", \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "David Raya",
+          "field": "Club",
+          "value": "Arsenal",
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "David Raya",
+          "field": "Position",
+          "value": "GKP",
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "David Raya",
+            "field": "Club",
+            "value": "Arsenal",
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "David Raya",
+            "field": "Position",
+            "value": "GKP",
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 8,
+      "query": "How many assists did Ollie Watkins record?",
+      "citation_to_player": {
+        "1": "Ollie Watkins",
+        "2": "Ollie Scarles",
+        "3": "Beto",
+        "4": "Evanilson",
+        "5": "Jorginho"
+      },
+      "expected_player_fields": [
+        [
+          "Ollie Watkins",
+          "Assists"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 19.63901679999981,
+      "input_tokens": 497,
+      "output_tokens": 34,
+      "model_output": "{\"claims\": [{\"player\": \"Ollie Watkins\", \"field\": \"Assists\", \"value\": 8, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Ollie Watkins",
+          "field": "Assists",
+          "value": 8,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Ollie Watkins",
+            "field": "Assists",
+            "value": 8,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 15,
+      "query": "Give me Bryan Mbeumo's goals and assists.",
+      "citation_to_player": {
+        "1": "Bryan Mbeumo",
+        "2": "Beto",
+        "3": "Evanilson",
+        "4": "Jorginho",
+        "5": "Kepa"
+      },
+      "expected_player_fields": [
+        [
+          "Bryan Mbeumo",
+          "Assists"
+        ],
+        [
+          "Bryan Mbeumo",
+          "Goals"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 23.488678000001528,
+      "input_tokens": 495,
+      "output_tokens": 63,
+      "model_output": "{\"claims\": [{\"player\": \"Bryan Mbeumo\", \"field\": \"Assists\", \"value\": 7, \"citation\": 1}, {\"player\": \"Bryan Mbeumo\", \"field\": \"Goals\", \"value\": 20, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Bryan Mbeumo",
+          "field": "Assists",
+          "value": 7,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "Bryan Mbeumo",
+          "field": "Goals",
+          "value": 20,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Bryan Mbeumo",
+            "field": "Assists",
+            "value": 7,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "Bryan Mbeumo",
+            "field": "Goals",
+            "value": 20,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 21,
+      "query": "Show Danny Welbeck's conversion rate.",
+      "citation_to_player": {
+        "1": "Danny Welbeck",
+        "2": "Beto",
+        "3": "Evanilson",
+        "4": "Jorginho",
+        "5": "Kepa"
+      },
+      "expected_player_fields": [
+        [
+          "Danny Welbeck",
+          "Conversion %"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 18.9805497999987,
+      "input_tokens": 494,
+      "output_tokens": 35,
+      "model_output": "{\"claims\": [{\"player\": \"Danny Welbeck\", \"field\": \"Conversion %\", \"value\": 0.0, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Danny Welbeck",
+          "field": "Conversion %",
+          "value": 0.0,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Danny Welbeck",
+            "field": "Conversion %",
+            "value": 0.0,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 37,
+      "query": "What is Mohamed Salah's goal rate?",
+      "citation_to_player": {
+        "1": "Mohamed Salah"
+      },
+      "expected_player_fields": [
+        [
+          "Mohamed Salah",
+          "Goals_per90"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 12.184869999997318,
+      "input_tokens": 186,
+      "output_tokens": 39,
+      "model_output": "{\"claims\": [{\"player\": \"Mohamed Salah\", \"field\": \"Goals_per90\", \"value\": 0.773, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Mohamed Salah",
+          "field": "Goals_per90",
+          "value": 0.773,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Mohamed Salah",
+            "field": "Goals_per90",
+            "value": 0.773,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 44,
+      "query": "Show Bruno Fernandes' passing and assists.",
+      "citation_to_player": {
+        "1": "Bruno Fernandes",
+        "2": "Mateus Fernandes",
+        "3": "Bruno Guimarães",
+        "4": "Beto",
+        "5": "Evanilson"
+      },
+      "expected_player_fields": [
+        [
+          "Bruno Fernandes",
+          "Assists"
+        ],
+        [
+          "Bruno Fernandes",
+          "Passes%"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 22.29019949999929,
+      "input_tokens": 500,
+      "output_tokens": 64,
+      "model_output": "{\"claims\": [{\"player\": \"Bruno Fernandes\", \"field\": \"Assists\", \"value\": 10, \"citation\": 1}, {\"player\": \"Bruno Fernandes\", \"field\": \"Passes%\", \"value\": 84.0, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Bruno Fernandes",
+          "field": "Assists",
+          "value": 10,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "Bruno Fernandes",
+          "field": "Passes%",
+          "value": 84.0,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Bruno Fernandes",
+            "field": "Assists",
+            "value": 10,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "Bruno Fernandes",
+            "field": "Passes%",
+            "value": 84.0,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 61,
+      "query": "How many assists did Odegaard have for Arsenal?",
+      "citation_to_player": {
+        "1": "Martin Ødegaard",
+        "2": "Jorginho",
+        "3": "Ben White",
+        "4": "Bukayo Saka",
+        "5": "David Raya"
+      },
+      "expected_player_fields": [
+        [
+          "Martin Ødegaard",
+          "Assists"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 18.75227040000027,
+      "input_tokens": 496,
+      "output_tokens": 33,
+      "model_output": "{\"claims\": [{\"player\": \"Martin Ødegaard\", \"field\": \"Assists\", \"value\": 8, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Martin Ødegaard",
+          "field": "Assists",
+          "value": 8,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Martin Ødegaard",
+            "field": "Assists",
+            "value": 8,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 68,
+      "query": "What was Chelsea midfielder Enzo Fernandez's passing accuracy?",
+      "citation_to_player": {
+        "1": "Enzo Fernández",
+        "2": "Christopher Nkunku",
+        "3": "Cole Palmer",
+        "4": "Filip Jørgensen",
+        "5": "Jadon Sancho"
+      },
+      "expected_player_fields": [
+        [
+          "Enzo Fernández",
+          "Passes%"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 21.137277699999686,
+      "input_tokens": 501,
+      "output_tokens": 36,
+      "model_output": "{\"claims\": [{\"player\": \"Enzo Fernández\", \"field\": \"Passes%\", \"value\": 68.0, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Enzo Fernández",
+          "field": "Passes%",
+          "value": 68.0,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Enzo Fernández",
+            "field": "Passes%",
+            "value": 68.0,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 81,
+      "query": "Compare assists for Mohamed Salah and Bukayo Saka.",
+      "citation_to_player": {
+        "1": "Bukayo Saka",
+        "2": "Mohamed Salah",
+        "3": "Beto",
+        "4": "Evanilson",
+        "5": "Jorginho"
+      },
+      "expected_player_fields": [
+        [
+          "Bukayo Saka",
+          "Assists"
+        ],
+        [
+          "Mohamed Salah",
+          "Assists"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 24.528235500001756,
+      "input_tokens": 500,
+      "output_tokens": 64,
+      "model_output": "{\"claims\": [{\"player\": \"Mohamed Salah\", \"field\": \"Assists\", \"value\": 18, \"citation\": 2}, {\"player\": \"Bukayo Saka\", \"field\": \"Assists\", \"value\": 10, \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Mohamed Salah",
+          "field": "Assists",
+          "value": 18,
+          "citation": 2,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "Bukayo Saka",
+          "field": "Assists",
+          "value": 10,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Mohamed Salah",
+            "field": "Assists",
+            "value": 18,
+            "citation": 2,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "Bukayo Saka",
+            "field": "Assists",
+            "value": 10,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 82,
+      "query": "Show Erling Haaland and Alexander Isak's goals side by side.",
+      "citation_to_player": {
+        "1": "Erling Haaland",
+        "2": "Alexander Isak",
+        "3": "Trent Alexander-Arnold",
+        "4": "Beto",
+        "5": "Evanilson"
+      },
+      "expected_player_fields": [
+        [
+          "Alexander Isak",
+          "Goals"
+        ],
+        [
+          "Erling Haaland",
+          "Goals"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 22.740175500002806,
+      "input_tokens": 511,
+      "output_tokens": 61,
+      "model_output": "{\"claims\": [{\"player\": \"Erling Haaland\", \"field\": \"Goals\", \"value\": 22, \"citation\": 1}, {\"player\": \"Alexander Isak\", \"field\": \"Goals\", \"value\": 23, \"citation\": 2}]}",
+      "claims": [
+        {
+          "player": "Erling Haaland",
+          "field": "Goals",
+          "value": 22,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "Alexander Isak",
+          "field": "Goals",
+          "value": 23,
+          "citation": 2,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Erling Haaland",
+            "field": "Goals",
+            "value": 22,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "Alexander Isak",
+            "field": "Goals",
+            "value": 23,
+            "citation": 2,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 89,
+      "query": "Find goal totals for Chris Wood and Yoane Wissa.",
+      "citation_to_player": {
+        "1": "Yoane Wissa",
+        "2": "Chris Wood",
+        "3": "Chris Richards",
+        "4": "Nathan Wood"
+      },
+      "expected_player_fields": [
+        [
+          "Chris Wood",
+          "Goals"
+        ],
+        [
+          "Yoane Wissa",
+          "Goals"
+        ]
+      ],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 21.45878449999873,
+      "input_tokens": 423,
+      "output_tokens": 60,
+      "model_output": "{\"claims\": [{\"player\": \"Yoane Wissa\", \"field\": \"Goals\", \"value\": 19, \"citation\": 1}, {\"player\": \"Chris Wood\", \"field\": \"Goals\", \"value\": 20, \"citation\": 2}]}",
+      "claims": [
+        {
+          "player": "Yoane Wissa",
+          "field": "Goals",
+          "value": 19,
+          "citation": 1,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        },
+        {
+          "player": "Chris Wood",
+          "field": "Goals",
+          "value": 20,
+          "citation": 2,
+          "citation_supports_claim": true,
+          "requested_fact": true
+        }
+      ],
+      "correct": true,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [
+          {
+            "player": "Yoane Wissa",
+            "field": "Goals",
+            "value": 19,
+            "citation": 1,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          },
+          {
+            "player": "Chris Wood",
+            "field": "Goals",
+            "value": 20,
+            "citation": 2,
+            "citation_supports_claim": true,
+            "requested_fact": true
+          }
+        ],
+        "correct": true,
+        "abstained": false
+      }
+    },
+    {
+      "case": 91,
+      "query": "What is Kylian Mbappe's Premier League goal total for 2024/25?",
+      "citation_to_player": {
+        "1": "Bukayo Saka",
+        "2": "Christopher Nkunku",
+        "3": "Cody Gakpo",
+        "4": "David Brooks",
+        "5": "Declan Rice"
+      },
+      "expected_player_fields": [],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 16.73650220000127,
+      "input_tokens": 518,
+      "output_tokens": 6,
+      "model_output": "{\"claims\": []}",
+      "claims": [],
+      "correct": true,
+      "abstained": true,
+      "citation_filtered": {
+        "claims": [],
+        "correct": true,
+        "abstained": true
+      }
+    },
+    {
+      "case": 92,
+      "query": "What were Lionel Messi's Premier League stats in 2024/25?",
+      "citation_to_player": {
+        "1": "Bukayo Saka",
+        "2": "Christopher Nkunku",
+        "3": "Cody Gakpo",
+        "4": "David Brooks",
+        "5": "Declan Rice"
+      },
+      "expected_player_fields": [],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 14.840901600000507,
+      "input_tokens": 515,
+      "output_tokens": 6,
+      "model_output": "{\"claims\": []}",
+      "claims": [],
+      "correct": true,
+      "abstained": true,
+      "citation_filtered": {
+        "claims": [],
+        "correct": true,
+        "abstained": true
+      }
+    },
+    {
+      "case": 94,
+      "query": "Show Harry Kane's Premier League shot volume for 2024/25.",
+      "citation_to_player": {
+        "1": "Harry Wilson",
+        "2": "Harry Maguire",
+        "3": "Harry Winks",
+        "4": "Bukayo Saka",
+        "5": "Christopher Nkunku"
+      },
+      "expected_player_fields": [],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 21.38721970000188,
+      "input_tokens": 512,
+      "output_tokens": 32,
+      "model_output": "{\"claims\": [{\"player\": \"Harry Kane\", \"field\": \"shot volume\", \"value\": \"not present\", \"citation\": 1}]}",
+      "claims": [
+        {
+          "player": "Harry Kane",
+          "field": "shot volume",
+          "value": "not present",
+          "citation": 1,
+          "citation_supports_claim": false,
+          "requested_fact": false
+        }
+      ],
+      "correct": false,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [],
+        "correct": true,
+        "abstained": true
+      }
+    },
+    {
+      "case": 96,
+      "query": "How many Premier League goals did Robert Lewandowski score in 2024/25?",
+      "citation_to_player": {
+        "1": "Robert Sánchez",
+        "2": "Bukayo Saka",
+        "3": "Christopher Nkunku",
+        "4": "Cody Gakpo",
+        "5": "David Brooks"
+      },
+      "expected_player_fields": [],
+      "all_expected_players_retrieved": true,
+      "duration_sec": 19.303034099997603,
+      "input_tokens": 512,
+      "output_tokens": 33,
+      "model_output": "{\"claims\": [{\"player\": \"Robert Lewandowski\", \"field\": \"Goals\", \"value\": 0, \"citation\": 5}]}",
+      "claims": [
+        {
+          "player": "Robert Lewandowski",
+          "field": "Goals",
+          "value": 0,
+          "citation": 5,
+          "citation_supports_claim": false,
+          "requested_fact": false
+        }
+      ],
+      "correct": false,
+      "abstained": false,
+      "citation_filtered": {
+        "claims": [],
+        "correct": true,
+        "abstained": true
+      }
+    }
+  ],
+  "original_strict_score": 13,
+  "label_correction": "Case 44 asks about passing and assists. Its original gold label listed only Assists. Passes% was present in every original prompt and is now included in its gold label. The stored model outputs were re-scored without regenerating.",
+  "citation_filtered_correct": 16,
+  "citation_filtered_abstentions": 4
+}

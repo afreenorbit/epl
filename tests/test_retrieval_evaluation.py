@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments"))
 
 import pandas as pd
 
-from audit_answers import grade
+from audit_answers import grade, guarded_evaluation
 from evaluate_retrieval import BM25, load_cases, metrics, reciprocal_rank_fusion
 from eplai.config import PLAYER_KNOWLEDGE_CSV
 
@@ -43,3 +43,17 @@ def test_citation_audit_requires_the_cited_row_to_support_the_value():
     assert not grade([{**good, "value": 9}], sources, required)["correct"]
     assert not grade([], sources, required)["correct"]
     assert grade([], sources, set())["correct"]
+
+
+def test_citation_filter_does_not_use_gold_facts_to_remove_a_claim():
+    sources = [{"citation": 1, "player": "A", "facts": {"Goals": 8, "Assists": 3}}]
+    required = {("A", "Goals")}
+    supported = {"player": "A", "field": "Goals", "value": 8, "citation": 1}
+    unsupported = {**supported, "value": 9}
+    extra_but_supported = {**supported, "field": "Assists", "value": 3}
+    result = guarded_evaluation(grade([supported, unsupported], sources, required), required)
+    assert result["correct"]
+    assert len(result["claims"]) == 1
+    result = guarded_evaluation(grade([supported, extra_but_supported], sources, required), required)
+    assert not result["correct"]
+    assert len(result["claims"]) == 2

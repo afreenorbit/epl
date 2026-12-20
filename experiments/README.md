@@ -32,3 +32,12 @@ python experiments/audit_answers.py --method bm25 --retrieval experiments/result
 ```
 
 This checks 16 declared questions, including four with no relevant profile. The output is a set of atomic claims, each citing an integer that maps to a retrieved row. A citation counts as correct when that exact row contains the same player, field, and reported value. Answer correctness requires all requested facts and no extra or unsupported claims. The audit is intentionally scoped to structured claims over the snapshot; it cannot validate arbitrary prose or public-web citations.
+
+| Local audit on the same 16 outputs | Correct answers | Unsupported questions correctly abstained |
+| --- | ---: | ---: |
+| Raw Qwen 3.5 4B output | 14/16 | 2/4 |
+| After filtering claims against the cited row | 16/16 | 4/4 |
+
+The raw model supplied 18 supported citations out of 20 claims. For the two failures, it attached an irrelevant citation to Harry Kane and supplied zero goals for Robert Lewandowski using a row for another player. The filter removes only claims that the cited row cannot verify. On this fixture the two answers then become empty and count as abstentions. The filter can still pass a correctly cited fact about the wrong subject or miss a valid paraphrase. Treat this result as a narrow evaluation of structured factual claims.
+
+An initial strict run scored 13/16 because case 44 asked about Bruno Fernandes' passing and assists but listed only assists in the gold label. The saved report preserves that initial score and regrades the original output with pass completion included. Pass completion was already present in the original prompt. Generation remained unchanged, and the reported median local answer time was 21.26 s including model warm-up effects. The filtering experiment uses the same stored generations. Neither the audit prompt nor the filter is wired into the deployed agent.

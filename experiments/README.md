@@ -41,3 +41,20 @@ This checks 16 declared questions, including four with no relevant profile. The 
 The raw model supplied 18 supported citations out of 20 claims. For the two failures, it attached an irrelevant citation to Harry Kane and supplied zero goals for Robert Lewandowski using a row for another player. The filter removes only claims that the cited row cannot verify. On this fixture the two answers then become empty and count as abstentions. The filter can still pass a correctly cited fact about the wrong subject or miss a valid paraphrase. Treat this result as a narrow evaluation of structured factual claims.
 
 An initial strict run scored 13/16 because case 44 asked about Bruno Fernandes' passing and assists but listed only assists in the gold label. The saved report preserves that initial score and regrades the original output with pass completion included. Pass completion was already present in the original prompt. Generation remained unchanged, and the reported median local answer time was 21.26 s including model warm-up effects. The filtering experiment uses the same stored generations. Neither the audit prompt nor the filter is wired into the deployed agent.
+
+## Harder entity and season cases
+
+```sh
+python experiments/entity_scope.py --output experiments/results/entity-scope.json
+```
+
+The 24-case fixture covers explicit comparisons, player descriptions, seasons outside the snapshot, ambiguous surnames, and comparisons with a missing player. The alternative resolves explicit names and unique surnames, rejects dates outside 2024/25, and refuses incomplete explicit comparisons.
+
+| Measure | BM25 | Entity and season resolver |
+| --- | ---: | ---: |
+| Complete evidence for explicit comparisons | 6/6 | 6/6 |
+| Complete evidence for role descriptions | 2/6 | 0/6 |
+| Candidates returned when scope was unsupported or ambiguous | 12/12 | 0/12 |
+| Recall@5 across answerable questions | 70.83% | 50.00% |
+
+The resolver is an experimental scope check. It sacrifices coverage when the question describes a player indirectly. The small fixture cannot establish that all ambiguous or unsupported inputs are caught. The deployed Halfspace request path does not use this resolver.

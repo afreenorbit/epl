@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments"))
 import pandas as pd
 
 from audit_answers import grade, guarded_evaluation
+from entity_scope import SnapshotResolver
 from evaluate_retrieval import BM25, load_cases, metrics, reciprocal_rank_fusion
 from eplai.config import PLAYER_KNOWLEDGE_CSV
 
@@ -57,3 +58,15 @@ def test_citation_filter_does_not_use_gold_facts_to_remove_a_claim():
     result = guarded_evaluation(grade([supported, extra_but_supported], sources, required), required)
     assert not result["correct"]
     assert len(result["claims"]) == 2
+
+
+def test_entity_scope_enforces_season_and_comparison_without_guessing():
+    resolver = SnapshotResolver(["André Onana", "Amadou Onana", "Phil Foden"])
+    assert resolver.search("Compare Andre Onana and Amadou Onana in 2024/25") == (
+        ["André Onana", "Amadou Onana"], "resolved"
+    )
+    assert resolver.search("What did Onana do?") == ([], "ambiguous_name")
+    assert resolver.search("Compare Phil Foden and Robert Lewandowski") == (
+        [], "incomplete_comparison"
+    )
+    assert resolver.search("Show Phil Foden in 2023–2024.") == ([], "outside_snapshot")

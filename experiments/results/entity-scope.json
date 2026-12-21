@@ -1,0 +1,786 @@
+{
+  "cases": 24,
+  "paid_api_calls": 0,
+  "summary": {
+    "bm25": {
+      "overall": {
+        "queries": 24,
+        "p50_ms": 0.12244999379618093,
+        "p95_ms": 1.2195600087579805,
+        "recall": 0.7083333333333334,
+        "reciprocal_rank": 0.6875,
+        "all_evidence": 0.6666666666666666,
+        "unsupported_candidate_rate": 1
+      },
+      "explicit_comparison": {
+        "queries": 6,
+        "p50_ms": 0.08630000229459256,
+        "p95_ms": 1.180325009045191,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "missing_player": {
+        "queries": 3,
+        "p50_ms": 0.0447999918833375,
+        "p95_ms": 0.050739997823257,
+        "unsupported_candidate_rate": 1
+      },
+      "needs_clarification": {
+        "queries": 3,
+        "p50_ms": 0.5407999997260049,
+        "p95_ms": 0.6148700005724095,
+        "unsupported_candidate_rate": 1
+      },
+      "outside_season": {
+        "queries": 6,
+        "p50_ms": 0.564500005566515,
+        "p95_ms": 1.1019499906979036,
+        "unsupported_candidate_rate": 1
+      },
+      "role_description": {
+        "queries": 6,
+        "p50_ms": 0.13534999743569642,
+        "p95_ms": 1.175950004835613,
+        "recall": 0.4166666666666667,
+        "reciprocal_rank": 0.375,
+        "all_evidence": 0.3333333333333333
+      }
+    },
+    "entity_scope": {
+      "overall": {
+        "queries": 24,
+        "p50_ms": 0.08230000094044954,
+        "p95_ms": 0.6107099987275433,
+        "recall": 0.5,
+        "reciprocal_rank": 0.5,
+        "all_evidence": 0.5,
+        "unsupported_candidate_rate": 0
+      },
+      "explicit_comparison": {
+        "queries": 6,
+        "p50_ms": 0.11079999967478216,
+        "p95_ms": 0.6620999993174337,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": 1
+      },
+      "missing_player": {
+        "queries": 3,
+        "p50_ms": 0.08070000330917537,
+        "p95_ms": 0.08357999904546887,
+        "unsupported_candidate_rate": 0
+      },
+      "needs_clarification": {
+        "queries": 3,
+        "p50_ms": 0.05630000669043511,
+        "p95_ms": 0.06404000014299527,
+        "unsupported_candidate_rate": 0
+      },
+      "outside_season": {
+        "queries": 6,
+        "p50_ms": 0.027699992642737925,
+        "p95_ms": 0.03074999403906986,
+        "unsupported_candidate_rate": 0
+      },
+      "role_description": {
+        "queries": 6,
+        "p50_ms": 0.1148000083048828,
+        "p95_ms": 0.52874999892083,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": 0
+      }
+    }
+  },
+  "per_query": {
+    "bm25": [
+      {
+        "case": 1,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Bukayo Saka",
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Erling Haaland",
+          "Christopher Nkunku",
+          "Cody Gakpo",
+          "David Brooks"
+        ],
+        "reason": "ranked",
+        "latency_ms": 1.0069999989354983,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 2,
+        "slice": "explicit_comparison",
+        "expected": [
+          "André Onana",
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "André Onana",
+          "André"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.09580000187270343,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 3,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Declan Rice",
+          "Bruno Guimarães"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Bruno Guimarães",
+          "Bruno Fernandes"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.07680000271648169,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 4,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Matheus Cunha",
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Yoane Wissa",
+          "Matheus Cunha",
+          "Matheus Nunes"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.053800002206116915,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 5,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Phil Foden",
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Phil Foden",
+          "Kaoru Mitoma",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "reason": "ranked",
+        "latency_ms": 1.2381000124150887,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 6,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White"
+        ],
+        "retrieved": [
+          "Morgan Gibbs-White",
+          "Morgan Rogers",
+          "Ben White"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.03779999678954482,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 7,
+        "slice": "role_description",
+        "expected": [
+          "André Onana",
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "Amadou Onana",
+          "Axel Disasi",
+          "Boubacar Kamara",
+          "Diego Carlos",
+          "Emiliano Martínez"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.16090000281110406,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "all_evidence": false
+      },
+      {
+        "case": 8,
+        "slice": "role_description",
+        "expected": [
+          "Martin Ødegaard"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Declan Rice",
+          "Gabriel Magalhães",
+          "Kai Havertz",
+          "Thomas Partey"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.09200000204145908,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 9,
+        "slice": "role_description",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Adam Webster",
+          "Bart Verbruggen",
+          "Brajan Gruda",
+          "Carlos Baleba",
+          "Danny Welbeck"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.826600007712841,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 10,
+        "slice": "role_description",
+        "expected": [
+          "Mohamed Salah"
+        ],
+        "retrieved": [
+          "Alisson Becker",
+          "Andy Robertson",
+          "Caoimhín Kelleher",
+          "Cody Gakpo",
+          "Conor Bradley"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.07300000288523734,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 11,
+        "slice": "role_description",
+        "expected": [
+          "Cole Palmer"
+        ],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer",
+          "Christopher Nkunku",
+          "Enzo Fernández",
+          "Filip Jørgensen"
+        ],
+        "reason": "ranked",
+        "latency_ms": 1.292400003876537,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 12,
+        "slice": "role_description",
+        "expected": [
+          "Chris Wood"
+        ],
+        "retrieved": [
+          "Morato",
+          "Murillo",
+          "Anthony Elanga",
+          "Chris Wood",
+          "Elliot Anderson"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.10979999206028879,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "all_evidence": true
+      },
+      {
+        "case": 13,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Bukayo Saka",
+          "Evanilson",
+          "Adama Traoré",
+          "Andy Robertson",
+          "Ethan Nwaneri"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.9528000082354993,
+        "returned_candidates": true
+      },
+      {
+        "case": 14,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Mohamed Salah",
+          "Adam Armstrong",
+          "David Brooks",
+          "Dwight McNeil",
+          "James Tarkowski"
+        ],
+        "reason": "ranked",
+        "latency_ms": 1.1144999880343676,
+        "returned_candidates": true
+      },
+      {
+        "case": 15,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Erling Haaland",
+          "David Brooks",
+          "Dwight McNeil",
+          "Thomas Partey",
+          "Adam Armstrong"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.1762000028975308,
+        "returned_candidates": true
+      },
+      {
+        "case": 16,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Bruno Fernandes",
+          "Mateus Fernandes",
+          "Bruno Guimarães",
+          "Bryan Mbeumo",
+          "Christopher Nkunku"
+        ],
+        "reason": "ranked",
+        "latency_ms": 1.0642999986885116,
+        "returned_candidates": true
+      },
+      {
+        "case": 17,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.0644999963697046,
+        "returned_candidates": true
+      },
+      {
+        "case": 18,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [
+          "Declan Rice",
+          "Emerson",
+          "Aaron Cresswell",
+          "Alphonse Areola",
+          "Carlos Soler"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.13509999553207308,
+        "returned_candidates": true
+      },
+      {
+        "case": 19,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [
+          "Amadou Onana",
+          "André Onana",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.6231000006664544,
+        "returned_candidates": true
+      },
+      {
+        "case": 20,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [
+          "Emiliano Martínez",
+          "Lisandro Martínez"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.05190000229049474,
+        "returned_candidates": true
+      },
+      {
+        "case": 21,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [
+          "Mateus Fernandes",
+          "Bruno Fernandes",
+          "Beto",
+          "Evanilson",
+          "Jorginho"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.5407999997260049,
+        "returned_candidates": true
+      },
+      {
+        "case": 22,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [
+          "Mohamed Salah",
+          "Robert Sánchez"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.0447999918833375,
+        "returned_candidates": true
+      },
+      {
+        "case": 23,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [
+          "Cole Palmer",
+          "Alex Palmer",
+          "Bukayo Saka",
+          "Christopher Nkunku",
+          "Cody Gakpo"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.051399998483248055,
+        "returned_candidates": true
+      },
+      {
+        "case": 24,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [
+          "Victor Kristiansen",
+          "Victor Lindelöf"
+        ],
+        "reason": "ranked",
+        "latency_ms": 0.029699993319809437,
+        "returned_candidates": true
+      }
+    ],
+    "entity_scope": [
+      {
+        "case": 1,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Bukayo Saka",
+          "Erling Haaland"
+        ],
+        "retrieved": [
+          "Bukayo Saka",
+          "Erling Haaland"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.4010999982710928,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 2,
+        "slice": "explicit_comparison",
+        "expected": [
+          "André Onana",
+          "Amadou Onana"
+        ],
+        "retrieved": [
+          "André Onana",
+          "Amadou Onana"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.749099999666214,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 3,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Declan Rice",
+          "Bruno Guimarães"
+        ],
+        "retrieved": [
+          "Declan Rice",
+          "Bruno Guimarães"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.10479999764356762,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 4,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Matheus Cunha",
+          "Yoane Wissa"
+        ],
+        "retrieved": [
+          "Matheus Cunha",
+          "Yoane Wissa"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.08929999603424221,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 5,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Phil Foden",
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [
+          "Phil Foden",
+          "Kaoru Mitoma"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.11680000170599669,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 6,
+        "slice": "explicit_comparison",
+        "expected": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White"
+        ],
+        "retrieved": [
+          "Morgan Rogers",
+          "Morgan Gibbs-White"
+        ],
+        "reason": "resolved",
+        "latency_ms": 0.04260000423528254,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "all_evidence": true
+      },
+      {
+        "case": 7,
+        "slice": "role_description",
+        "expected": [
+          "André Onana",
+          "Amadou Onana"
+        ],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.10820000898092985,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 8,
+        "slice": "role_description",
+        "expected": [
+          "Martin Ødegaard"
+        ],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.12140000762883574,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 9,
+        "slice": "role_description",
+        "expected": [
+          "Kaoru Mitoma"
+        ],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.0990999978967011,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 10,
+        "slice": "role_description",
+        "expected": [
+          "Mohamed Salah"
+        ],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.17189999925903976,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 11,
+        "slice": "role_description",
+        "expected": [
+          "Cole Palmer"
+        ],
+        "retrieved": [],
+        "reason": "ambiguous_name",
+        "latency_ms": 0.6476999988080934,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 12,
+        "slice": "role_description",
+        "expected": [
+          "Chris Wood"
+        ],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.09699999645818025,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "all_evidence": false
+      },
+      {
+        "case": 13,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.027699992642737925,
+        "returned_candidates": false
+      },
+      {
+        "case": 14,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.02849999873433262,
+        "returned_candidates": false
+      },
+      {
+        "case": 15,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.01619999238755554,
+        "returned_candidates": false
+      },
+      {
+        "case": 16,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.027699992642737925,
+        "returned_candidates": false
+      },
+      {
+        "case": 17,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.006100002792663872,
+        "returned_candidates": false
+      },
+      {
+        "case": 18,
+        "slice": "outside_season",
+        "expected": [],
+        "retrieved": [],
+        "reason": "outside_snapshot",
+        "latency_ms": 0.031499992473982275,
+        "returned_candidates": false
+      },
+      {
+        "case": 19,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [],
+        "reason": "ambiguous_name",
+        "latency_ms": 0.06489999941550195,
+        "returned_candidates": false
+      },
+      {
+        "case": 20,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [],
+        "reason": "ambiguous_name",
+        "latency_ms": 0.04919999628327787,
+        "returned_candidates": false
+      },
+      {
+        "case": 21,
+        "slice": "needs_clarification",
+        "expected": [],
+        "retrieved": [],
+        "reason": "ambiguous_name",
+        "latency_ms": 0.05630000669043511,
+        "returned_candidates": false
+      },
+      {
+        "case": 22,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [],
+        "reason": "incomplete_comparison",
+        "latency_ms": 0.08070000330917537,
+        "returned_candidates": false
+      },
+      {
+        "case": 23,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [],
+        "reason": "incomplete_comparison",
+        "latency_ms": 0.07049999840091914,
+        "returned_candidates": false
+      },
+      {
+        "case": 24,
+        "slice": "missing_player",
+        "expected": [],
+        "retrieved": [],
+        "reason": "unresolved_name",
+        "latency_ms": 0.0838999985717237,
+        "returned_candidates": false
+      }
+    ]
+  }
+}

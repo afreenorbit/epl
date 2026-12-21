@@ -1,0 +1,153 @@
+[
+  [
+    "explicit_comparison",
+    "Compare the assists of Bukayo Saka and Erling Haaland in 2024/25.",
+    [
+      "Bukayo Saka",
+      "Erling Haaland"
+    ]
+  ],
+  [
+    "explicit_comparison",
+    "Compare André Onana with Amadou Onana in 2024–2025.",
+    [
+      "André Onana",
+      "Amadou Onana"
+    ]
+  ],
+  [
+    "explicit_comparison",
+    "Declan Rice vs Bruno Guimaraes for defensive work in the snapshot.",
+    [
+      "Declan Rice",
+      "Bruno Guimarães"
+    ]
+  ],
+  [
+    "explicit_comparison",
+    "Compare the shooting totals of Matheus Cunha and Yoane Wissa.",
+    [
+      "Matheus Cunha",
+      "Yoane Wissa"
+    ]
+  ],
+  [
+    "explicit_comparison",
+    "How did Foden and Mitoma differ on assists?",
+    [
+      "Phil Foden",
+      "Kaoru Mitoma"
+    ]
+  ],
+  [
+    "explicit_comparison",
+    "Compare Morgan Rogers and Morgan Gibbs-White.",
+    [
+      "Morgan Rogers",
+      "Morgan Gibbs-White"
+    ]
+  ],
+  [
+    "role_description",
+    "Pull both Onanas, United's keeper and Villa's midfielder.",
+    [
+      "André Onana",
+      "Amadou Onana"
+    ]
+  ],
+  [
+    "role_description",
+    "What were the 2024/25 numbers for the Arsenal captain from Norway?",
+    [
+      "Martin Ødegaard"
+    ]
+  ],
+  [
+    "role_description",
+    "Show the left-sided Japanese Brighton winger's carries.",
+    [
+      "Kaoru Mitoma"
+    ]
+  ],
+  [
+    "role_description",
+    "Give me the shot volume of Liverpool's Egyptian forward.",
+    [
+      "Mohamed Salah"
+    ]
+  ],
+  [
+    "role_description",
+    "How many assists did the Chelsea player nicknamed Cold Palmer record?",
+    [
+      "Cole Palmer"
+    ]
+  ],
+  [
+    "role_description",
+    "Pull the stats of Nottingham Forest's New Zealand striker.",
+    [
+      "Chris Wood"
+    ]
+  ],
+  [
+    "outside_season",
+    "Show Bukayo Saka's assists for 2023/24.",
+    []
+  ],
+  [
+    "outside_season",
+    "What were Mohamed Salah's goals in 2025/26?",
+    []
+  ],
+  [
+    "outside_season",
+    "Compare Erling Haaland's 2024/25 and 2025/26 goal totals.",
+    []
+  ],
+  [
+    "outside_season",
+    "What was Bruno Fernandes' pass completion in 2022–23?",
+    []
+  ],
+  [
+    "outside_season",
+    "How often did Cole Palmer shoot in 2025-2026?",
+    []
+  ],
+  [
+    "outside_season",
+    "Give me Declan Rice's 2021/22 stats for West Ham.",
+    []
+  ],
+  [
+    "needs_clarification",
+    "What club does Onana play for in this snapshot?",
+    []
+  ],
+  [
+    "needs_clarification",
+    "Give me Martinez's profile without assuming a team or given name.",
+    []
+  ],
+  [
+    "needs_clarification",
+    "Which position does Fernandes have? I have only the surname.",
+    []
+  ],
+  [
+    "missing_player",
+    "Compare Robert Lewandowski and Mohamed Salah in this snapshot.",
+    []
+  ],
+  [
+    "missing_player",
+    "Compare Lionel Messi with Cole Palmer in 2024/25.",
+    []
+  ],
+  [
+    "missing_player",
+    "What did Victor Osimhen score in this Premier League snapshot?",
+    []
+  ]
+]

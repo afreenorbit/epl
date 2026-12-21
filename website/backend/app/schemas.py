@@ -46,6 +46,11 @@ class PlayerStatsResponse(BaseModel):
     stats: dict[str, Any]
 
 
+class PlayerComparisonResponse(BaseModel):
+    season: str
+    players: tuple[PlayerStatsResponse, PlayerStatsResponse]
+
+
 class AnswerSource(BaseModel):
     title: str
     url: str

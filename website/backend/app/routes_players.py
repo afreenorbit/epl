@@ -9,6 +9,7 @@ from eplai.rag.context import get_player_stats
 from eplai.similarity import load_store, similar_players_records
 
 from .schemas import (
+    PlayerComparisonResponse,
     PlayerStatsResponse,
     PlayerSummary,
     SimilarPlayersResponse,
@@ -55,10 +56,7 @@ def list_players(
     ]
 
 
-@router.get("/{name}", response_model=PlayerStatsResponse)
-def player_detail(name: str) -> PlayerStatsResponse:
-    """Headline statistics for one player."""
-    resolved = _resolve_or_404(name)
+def _player_stats(resolved: str) -> PlayerStatsResponse:
 
     stats = get_player_stats(resolved)
 
@@ -82,6 +80,30 @@ def player_detail(name: str) -> PlayerStatsResponse:
         ),
         stats={k: v for k, v in stats.items() if k not in ("Player", "Club", "Position")},
     )
+
+
+@router.get("/compare", response_model=PlayerComparisonResponse)
+def compare_players(
+    left: str = Query(min_length=1, max_length=100),
+    right: str = Query(min_length=1, max_length=100),
+) -> PlayerComparisonResponse:
+    """Compare two unambiguous full names in one snapshot request."""
+    names = {name.casefold(): name for name in load_store().player_names}
+    left_name = names.get(left.strip().casefold())
+    right_name = names.get(right.strip().casefold())
+    if not left_name or not right_name:
+        raise HTTPException(status_code=404, detail="Choose two full names from the 2024/25 snapshot.")
+    if left_name == right_name:
+        raise HTTPException(status_code=422, detail="Choose two different players.")
+    return PlayerComparisonResponse(season="2024/25", players=(
+        _player_stats(left_name), _player_stats(right_name),
+    ))
+
+
+@router.get("/{name}", response_model=PlayerStatsResponse)
+def player_detail(name: str) -> PlayerStatsResponse:
+    """Headline statistics for one player."""
+    return _player_stats(_resolve_or_404(name))
 
 
 @router.get("/{name}/similar", response_model=SimilarPlayersResponse)

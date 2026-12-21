@@ -137,6 +137,9 @@ export function Header({ health }: Props) {
           <NavLink className="nav__link" to="/ask">
             Ask
           </NavLink>
+          <NavLink className="nav__link" to="/compare">
+            Compare
+          </NavLink>
 
           {SECTIONS.map((section) => (
             <a className="nav__link" key={section.href} href={section.href}>

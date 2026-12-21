@@ -2,14 +2,15 @@ import type {
   AgentEvent,
   Health,
   PlayerSummary,
+  PlayerComparison,
   SimilarPlayer,
   WebSource,
 } from "../types";
 
 const BASE = (import.meta.env.VITE_API_BASE ?? "").trim();
 
-async function getJson<T>(path: string): Promise<T> {
-  const response = await fetch(`${BASE}${path}`);
+async function getJson<T>(path: string, signal?: AbortSignal): Promise<T> {
+  const response = await fetch(`${BASE}${path}`, { signal });
 
   if (!response.ok) {
     const detail = await response.json().catch(() => ({}));
@@ -26,6 +27,11 @@ export const api = {
 
   players: (query: string) =>
     getJson<PlayerSummary[]>(`/api/players?q=${encodeURIComponent(query)}&limit=8`),
+  playerList: () => getJson<PlayerSummary[]>("/api/players?limit=500"),
+  comparePlayers: (left: string, right: string, signal: AbortSignal) => {
+    const params = new URLSearchParams({ left, right });
+    return getJson<PlayerComparison>(`/api/players/compare?${params}`, signal);
+  },
 
   similar: (name: string, topK = 5) =>
     getJson<{ query_player: string; results: SimilarPlayer[] }>(

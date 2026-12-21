@@ -5,6 +5,7 @@ import { api } from "./api/client";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { Ask } from "./routes/Ask";
+import { Compare } from "./routes/Compare";
 import { Home } from "./routes/Home";
 import type { Health } from "./types";
 
@@ -37,6 +38,7 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home health={health} suggestions={suggestions} />} />
+          <Route path="/compare" element={<Compare />} />
           <Route
             path="/ask"
             element={<Ask health={health} suggestions={suggestions} />}

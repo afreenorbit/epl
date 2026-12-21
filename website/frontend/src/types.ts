@@ -84,6 +84,18 @@ export interface Answer {
   sources: AnswerSource[];
 }
 
+export interface PlayerComparison {
+  season: string;
+  players: [PlayerSnapshot, PlayerSnapshot];
+}
+
+export interface PlayerSnapshot {
+  player: string;
+  club: string | null;
+  position_label: string | null;
+  stats: Record<string, number | null>;
+}
+
 export interface PlayerSummary {
   name: string;
   club: string | null;

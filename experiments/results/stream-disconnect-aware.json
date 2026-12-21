@@ -1,0 +1,306 @@
+{
+  "variant": "disconnect_aware",
+  "python": "3.12.13",
+  "paid_calls": 0,
+  "rows": [
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 545.9003999858396,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 26.77320000657346,
+      "finished_ms": 38.553000005776994,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 91.54819999821484,
+      "finished_ms": 137.46880000689998,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 403.09129998786375,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 0.7429999968735501,
+      "finished_ms": 6.577899999683723,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.50499999325257,
+      "finished_ms": 128.41710000066087,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 450.0594999990426,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 24.936400004662573,
+      "finished_ms": 44.1553999989992,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.47659999527968,
+      "finished_ms": 132.48649999150075,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 403.92229999997653,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 0.625100001343526,
+      "finished_ms": 6.657800011453219,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 94.26600000006147,
+      "finished_ms": 130.84510000771843,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 403.25550000125077,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 3.247100001317449,
+      "finished_ms": 9.574100011377595,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.2083999903407,
+      "finished_ms": 133.86549999995623,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 405.1612000039313,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 0.8947000023908913,
+      "finished_ms": 7.37920000392478,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.12019998813048,
+      "finished_ms": 128.52829998882953,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 405.5877000064356,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 1.0211000044364482,
+      "finished_ms": 7.982000010088086,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.47570000297856,
+      "finished_ms": 130.42050000512972,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 408.1482000037795,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 0.7746999908704311,
+      "finished_ms": 7.8436000039801,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 92.10549999261275,
+      "finished_ms": 128.256899988628,
+      "answer_and_done": false
+    }
+  ],
+  "summary": {
+    "complete": {
+      "requests": 8,
+      "provider_calls": 48,
+      "calls_after_disconnect": 0,
+      "answer_and_done": 8,
+      "release_after_disconnect_p50_ms": null
+    },
+    "after_start": {
+      "requests": 8,
+      "provider_calls": 2,
+      "calls_after_disconnect": 0,
+      "answer_and_done": 0,
+      "release_after_disconnect_p50_ms": 0.9579000034136698
+    },
+    "during_search": {
+      "requests": 8,
+      "provider_calls": 16,
+      "calls_after_disconnect": 0,
+      "answer_and_done": 0,
+      "release_after_disconnect_p50_ms": 92.34204999665963
+    }
+  }
+}

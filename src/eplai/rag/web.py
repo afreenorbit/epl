@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from ..cancellation import disconnected
 from ..config import settings
 from .cache import SlidingWindowRateLimiter, TtlCache
 
@@ -159,6 +160,8 @@ class AnakinClient:
             return {**cached, "_cache_hit": True}
 
         self._check_rate_limit()
+        if disconnected():
+            return {"results": []}
         response = requests.post(
             SEARCH_ENDPOINT,
             headers=headers,
@@ -179,6 +182,8 @@ class AnakinClient:
             return {**cached, "_cache_hit": True}
 
         self._check_rate_limit()
+        if disconnected():
+            return {}
         response = requests.post(
             SCRAPE_ENDPOINT,
             headers=headers,
@@ -268,6 +273,8 @@ def scrape_documents(
     documents: list[dict[str, Any]] = []
 
     for result in results:
+        if disconnected():
+            break
         url = result.get("url")
 
         if not url:

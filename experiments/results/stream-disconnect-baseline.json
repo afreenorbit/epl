@@ -1,0 +1,386 @@
+{
+  "variant": "baseline",
+  "python": "3.12.13",
+  "paid_calls": 0,
+  "rows": [
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 496.4981000084663,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 26.471199991647154,
+      "finished_ms": 32.482800001162104,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 364.26689999643713,
+      "finished_ms": 398.4104999981355,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 410.63059998850804,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 27.55810000235215,
+      "finished_ms": 36.401600009412505,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 366.4503999898443,
+      "finished_ms": 409.8414000036428,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 425.67859998962376,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": 0.7630000036442652,
+      "finished_ms": 12.166300002718344,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 365.47459999565035,
+      "finished_ms": 410.12629999022465,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 407.84960000019055,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 27.131599999847822,
+      "finished_ms": 32.31890000461135,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 367.9772000032244,
+      "finished_ms": 424.0412000071956,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 414.95360000408255,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 27.24060000036843,
+      "finished_ms": 36.25299999839626,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 364.9191000004066,
+      "finished_ms": 405.0530999957118,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 414.84749999654014,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 27.509099993039854,
+      "finished_ms": 40.02749999926891,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 365.9241999994265,
+      "finished_ms": 410.7493999908911,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 411.82320000370964,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 26.891100002103485,
+      "finished_ms": 35.4386999970302,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 370.03269999695476,
+      "finished_ms": 408.643699993263,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "complete",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape",
+        "model_answer"
+      ],
+      "calls_started_after_disconnect": [],
+      "released_after_disconnect_ms": null,
+      "finished_ms": 408.45119999721646,
+      "answer_and_done": true
+    },
+    {
+      "scenario": "after_start",
+      "calls": [
+        "model_gather"
+      ],
+      "calls_started_after_disconnect": [
+        "model_gather"
+      ],
+      "released_after_disconnect_ms": 26.785499998368323,
+      "finished_ms": 31.79749999253545,
+      "answer_and_done": false
+    },
+    {
+      "scenario": "during_search",
+      "calls": [
+        "model_gather",
+        "web_search",
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "calls_started_after_disconnect": [
+        "web_scrape",
+        "web_scrape",
+        "web_scrape"
+      ],
+      "released_after_disconnect_ms": 364.0209000004688,
+      "finished_ms": 398.52350000001024,
+      "answer_and_done": false
+    }
+  ],
+  "summary": {
+    "complete": {
+      "requests": 8,
+      "provider_calls": 48,
+      "calls_after_disconnect": 0,
+      "answer_and_done": 8,
+      "release_after_disconnect_p50_ms": null
+    },
+    "after_start": {
+      "requests": 8,
+      "provider_calls": 7,
+      "calls_after_disconnect": 7,
+      "answer_and_done": 0,
+      "release_after_disconnect_p50_ms": 27.011350000975654
+    },
+    "during_search": {
+      "requests": 8,
+      "provider_calls": 40,
+      "calls_after_disconnect": 24,
+      "answer_and_done": 0,
+      "release_after_disconnect_p50_ms": 365.6993999975384
+    }
+  }
+}

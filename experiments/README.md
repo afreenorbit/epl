@@ -1,5 +1,7 @@
 # Player retrieval and answer evaluation
 
+[See the SSE disconnect benchmark and screenshot](DISCONNECT.md) for the behavior of active requests when the browser closes the stream.
+
 The evaluation uses 397 player profiles in the checked-in 2024/25 snapshot. The 100 labeled queries consist of 60 exact-name questions, 20 aliases or spelling variations, 10 two-player comparisons, and 10 questions whose players are absent from the corpus. The fixture and per-query scores are checked in. These are author-written cases and do not estimate production traffic quality.
 
 ## Reproduce ranking

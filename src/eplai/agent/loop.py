@@ -12,6 +12,7 @@ import time
 import ast
 from typing import Any, Iterator
 
+from ..cancellation import disconnected
 from ..config import settings
 from . import events
 from .events import AgentEvent
@@ -302,6 +303,8 @@ class FootballAgent:
         try:
             yield from self._stream(user_query)
         except Exception as exc:  # surface failures as events, never as tracebacks
+            if disconnected():
+                return
             message = _explain(exc)
 
             yield events.error(message)
@@ -348,6 +351,8 @@ class FootballAgent:
 
         for iteration in range(1, self.max_iterations + 1):
             yield events.thinking(iteration)
+            if disconnected():
+                return
 
             response = self.client.chat.completions.create(
                 model=self.model,
@@ -359,16 +364,25 @@ class FootballAgent:
                 ),
             )
 
+            if disconnected():
+                return
             message = response.choices[0].message
             messages.append(_message_to_dict(message))
 
             if not message.tool_calls:
                 yield events.writing()
-                yield AgentEvent(type="answer", answer=self._synthesise(messages))
+                if disconnected():
+                    return
+                answer = self._synthesise(messages)
+                if disconnected():
+                    return
+                yield AgentEvent(type="answer", answer=answer)
                 yield events.done()
                 return
 
             for tool_call in message.tool_calls:
+                if disconnected():
+                    return
                 yield from self._run_tool_call(
                     tool_call, messages, executed_calls, used_tools, budget, iteration
                 )
@@ -382,9 +396,14 @@ class FootballAgent:
                 exhausted_iterations = False
                 break
 
+        if disconnected():
+            return
         yield events.writing()
-
+        if disconnected():
+            return
         answer = self._synthesise(messages)
+        if disconnected():
+            return
 
         if exhausted_iterations:
             answer.setdefault("limitations", []).append(
@@ -479,8 +498,12 @@ class FootballAgent:
             arguments=arguments,
         )
 
+        if disconnected():
+            return
         started = time.perf_counter()
         result = execute_tool(tool_name, arguments)
+        if disconnected():
+            return
         duration_ms = int((time.perf_counter() - started) * 1000)
 
         failed = isinstance(result, dict) and bool(result.get("error"))

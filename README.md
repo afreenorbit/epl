@@ -18,6 +18,8 @@ content, and current football web context before writing the answer.
 
 Open **Compare** to get two players’ season totals and per-90 figures from one request, with no model key needed. The URL keeps the selected players so you can share or reopen the comparison.
 
+The [stream disconnect benchmark](experiments/DISCONNECT.md) shows how Halfspace stops scheduling provider work after the browser leaves an Ask stream, with before-and-after results and a screenshot.
+
 - Finds comparable players using standard, Autoencoder, Siamese, and Triplet representations.
 - Uses consensus across learned embeddings instead of trusting one similarity model.
 - Retrieves exact per-90 statistics from the modelling dataset.

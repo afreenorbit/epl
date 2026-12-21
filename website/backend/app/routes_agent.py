@@ -9,13 +9,16 @@ from __future__ import annotations
 
 import json
 import math
-from typing import Iterator
+from threading import Event
 
+from anyio import create_task_group, to_thread
 from fastapi import APIRouter, HTTPException, Query
 from fastapi.responses import StreamingResponse
+from starlette.types import Receive, Scope, Send
 
 from eplai.agent import FootballAgent
 from eplai.agent.tools import search_football_web
+from eplai.cancellation import bind_disconnect
 from eplai.rag.web import AnakinClient, WebSearchError, normalise_agentic_result
 
 from .schemas import (
@@ -63,6 +66,40 @@ def _sse(event_name: str, payload: dict) -> str:
     return f"event: {event_name}\ndata: {data}\n\n"
 
 
+class AgentStreamResponse(StreamingResponse):
+    """Observe disconnects while the next synchronous agent step is in flight."""
+
+    def __init__(self, chunks, signal: Event, **kwargs):
+        super().__init__(chunks, **kwargs)
+        self.signal = signal
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send):
+        async def send_while_connected(message):
+            if not self.signal.is_set():
+                await send(message)
+
+        try:
+            async with create_task_group() as tasks:
+                async def monitor():
+                    await self.listen_for_disconnect(receive)
+                    self.signal.set()
+                    tasks.cancel_scope.cancel()
+
+                tasks.start_soon(monitor)
+                try:
+                    await self.stream_response(send_while_connected)
+                except OSError:
+                    self.signal.set()
+                finally:
+                    tasks.cancel_scope.cancel()
+        finally:
+            # run_sync waits for its current worker step. Closing the iterator
+            # here cannot race with next() on the worker thread.
+            await self.body_iterator.aclose()
+        if self.background is not None:
+            await self.background()
+
+
 @router.get("/ask/stream")
 def ask_stream(
     q: str = Query(..., description="The question to ask."),
@@ -71,18 +108,31 @@ def ask_stream(
     """Stream the agent's progress and its final structured answer."""
     question = _validate(q)
 
-    def generate() -> Iterator[str]:
+    signal = Event()
+
+    async def generate():
         agent = FootballAgent(max_iterations=max_iterations)
+        source = agent.stream(question)
+
+        def advance():
+            with bind_disconnect(signal):
+                return next(source, None)
 
         try:
-            for event in agent.stream(question):
+            while not signal.is_set():
+                event = await to_thread.run_sync(advance, abandon_on_cancel=False)
+                if event is None or signal.is_set():
+                    break
                 yield _sse(event.type, event.to_dict())
         except Exception as exc:  # a failure after headers are sent
-            yield _sse("error", {"type": "error", "detail": str(exc)})
-            yield _sse("done", {"type": "done"})
+            if not signal.is_set():
+                yield _sse("error", {"type": "error", "detail": str(exc)})
+                yield _sse("done", {"type": "done"})
+        finally:
+            source.close()
 
-    return StreamingResponse(
-        generate(),
+    return AgentStreamResponse(
+        generate(), signal,
         media_type="text/event-stream",
         headers={
             "Cache-Control": "no-cache",

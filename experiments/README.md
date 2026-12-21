@@ -58,3 +58,19 @@ The 24-case fixture covers explicit comparisons, player descriptions, seasons ou
 | Recall@5 across answerable questions | 70.83% | 50.00% |
 
 The resolver is an experimental scope check. It sacrifices coverage when the question describes a player indirectly. The small fixture cannot establish that all ambiguous or unsupported inputs are caught. The deployed Halfspace request path does not use this resolver.
+
+## Server-Sent Events delivery
+
+```sh
+python -m pip install -e ".[web]" httpx
+python experiments/sse_delivery.py --output experiments/results/sse-delivery.json
+```
+
+The local experiment runs Halfspace's actual `/api/ask/stream` route over HTTP/1.1. A controlled agent emits four synthetic events 120 ms apart. The comparison wrapper holds headers and SSE frames until the final body. It models a response buffer without making any claim about the deployed proxy.
+
+| Delivery | Median time to first event | Median time to last event |
+| --- | ---: | ---: |
+| Streamed | 4.48 ms | 369.53 ms |
+| Buffered | 369.13 ms | 369.19 ms |
+
+Both paths delivered all four events in order on five requests. Buffering delayed visible progress by about 365 ms without materially changing when the last event arrived. The report captures client receipt times, so these values measure event delivery over a local HTTP connection with a model substitute.
